@@ -7,7 +7,8 @@ import { SkillsComponent } from './pages/skills/skills.component';
 import { ProjectsComponent } from "./pages/project/project.component";
 import { BlogSectionComponent } from './pages/blog-section/blog-section.component';
 import { CtaComponent } from './pages/cta/cta.component';
-import { ChatBoxComponent } from './pages/cta/chat-box/chat-box.component';
+// HazAI desativada: descomente para reativar o chat
+// import { ChatBoxComponent } from './pages/cta/chat-box/chat-box.component';
 import { FooterComponent } from './shared/footer/footer.component';
 
 @Component({
@@ -21,7 +22,7 @@ import { FooterComponent } from './shared/footer/footer.component';
     ProjectsComponent,
     BlogSectionComponent,
     CtaComponent,
-    ChatBoxComponent,
+    // ChatBoxComponent, // HazAI desativada
     FooterComponent
 ],
   templateUrl: './app.component.html',

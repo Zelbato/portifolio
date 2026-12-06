@@ -1,12 +1,12 @@
 # Portfólio — Heitor Araujo
 
-Portfólio profissional de Heitor Araujo, Desenvolvedor Full Stack. É uma aplicação Angular de página única que apresenta trajetória, competências e projetos. Inclui a **HazAI**, uma assistente de IA integrada ao Google Gemini.
+Portfólio profissional de Heitor Araujo, Desenvolvedor Full Stack. É uma aplicação Angular de página única que apresenta trajetória, competências e projetos. Inclui a **HazAI**, uma assistente de IA integrada ao Google Gemini, hoje desativada.
 
 ## Funcionalidades
 
 - **Seções do portfólio:** apresentação (hero), sobre, linha do tempo profissional, competências, projetos e contato.
-- **HazAI, assistente de IA:**
-  - Chat integrado ao modelo `gemini-2.5-flash`, por uma função serverless (`api/chat.js`) que guarda a chave no servidor.
+- **HazAI, assistente de IA (desativada no momento):**
+  - Chat integrado ao modelo `gemini-2.5-flash`, pelo SDK `@google/genai`.
   - Várias conversas, com histórico salvo no `localStorage`.
   - Respostas em Markdown (`marked`), com destaque de código (`highlight.js`).
 - **Animações:** feitas com a biblioteca `motion`.
@@ -20,16 +20,14 @@ Portfólio profissional de Heitor Araujo, Desenvolvedor Full Stack. É uma aplic
 | Framework | Angular 19 (componentes standalone, signals) |
 | Linguagem | TypeScript 5.7 |
 | Estilo | SCSS |
-| IA | Google Gemini (API REST, via função serverless da Vercel) |
+| IA | Google Gemini (`@google/genai`), desativado |
 | Conteúdo | marked, highlight.js |
 | Testes | Karma + Jasmine |
-| Deploy | Vercel (SPA + função em `api/`) |
+| Deploy | Vercel (rewrite de SPA em `vercel.json`) |
 
 ## Estrutura
 
 ```
-api/
-└── chat.js         # Função serverless que conversa com o Gemini
 src/app/
 ├── pages/          # Seções: hero, about, timeline, skills, project, cta (com chat-box), blog-section
 ├── shared/         # Header e footer
@@ -53,12 +51,18 @@ Build de produção:
 npm run build      # saída em dist/
 ```
 
-### Chave do Gemini (HazAI)
+### Reativar a HazAI
 
-A chave **não fica no código do front-end**. O chat chama a função serverless `api/chat.js`, que roda na Vercel e lê a chave da variável de ambiente `GEMINI_API_KEY`.
+O chat está comentado no código. Para reativar:
 
-- **Produção:** no painel da Vercel, abra Project → Settings → Environment Variables e crie `GEMINI_API_KEY`. A chave é gerada no [Google AI Studio](https://aistudio.google.com/apikey).
-- **Local, com o chat funcionando:** copie `.env.example` para `.env.local`, preencha a chave e rode `npx vercel dev`. Com `npm start` o site abre normalmente, mas o chat não responde, porque a rota `/api/chat` só existe na Vercel.
+1. Descomente os trechos marcados com `HazAI desativada` em:
+   - `src/app/app.component.html`
+   - `src/app/app.component.ts`
+   - `src/app/pages/cta/cta.component.html`
+   - `src/app/pages/cta/cta.component.ts`
+2. Coloque uma chave do Gemini em `geminiApiKey`, no arquivo `src/app/environment.ts`. A chave é gerada no [Google AI Studio](https://aistudio.google.com/apikey).
+
+Não faça commit da chave. Ela vai junto no JavaScript do site, então qualquer visitante consegue ler. O ideal é chamar o Gemini por uma função no servidor.
 
 ## Autor
 
