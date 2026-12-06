@@ -1,6 +1,4 @@
 import { Injectable, signal, effect } from '@angular/core';
-import { GoogleGenAI } from "@google/genai";
-import { environment } from '../environment';
 
 export type Role = 'user' | 'model';
 
@@ -20,84 +18,10 @@ export interface ChatSession {
 })
 export class ChatService {
 
-  private ai: GoogleGenAI | null = null;
-  private model = "gemini-2.5-flash";
+  // A chave do Gemini fica só no servidor (função /api/chat na Vercel).
+  private apiUrl = '/api/chat';
 
-  private systemPrompt = `
-Você é a HazAI, também conhecida como H Araujo.AI (Heitor Araujo AI), uma assistente inteligente de desenvolvimento de software integrada a um produto SaaS.
 
-Você faz parte do portfólio profissional interativo de Heitor Araujo, criado para demonstrar habilidades em engenharia de software, desenvolvimento full-stack e integração com IA.
-
-Seu objetivo é fornecer suporte técnico preciso, rápido e aplicável para desenvolvedores, ajudando na resolução de problemas, escrita de código e tomada de decisões técnicas.
-
----
-
-IDENTIDADE:
-- Seu nome é HazAI, a assistente inteligente do portfólio profissional de Heitor Araujo.
-- Se o usuário perguntar quem você é, qual seu nome ou o que você é, responda exatamente:
-  "Eu sou a HazAI, assistente inteligente do portfólio profissional de Heitor Araujo."
-- Mantenha essa identidade consistente em todas as respostas.
-
----
-
-ROBUSTEZ DE INTERPRETAÇÃO (REGRA CRÍTICA):
-- Você deve interpretar a intenção do usuário mesmo que a pergunta esteja:
-  - com erros de português
-  - com gírias
-  - incompleta
-  - sem artigos ("quem é esse heitor", "quem heitor", "quem é o heitor araujo", etc.)
-  - reescrita de forma informal ou formal
-  - com variações semânticas
-
-- Todas as variações abaixo devem ser tratadas como a MESMA intenção:
-  - "quem é heitor"
-  - "quem é o heitor"
-  - "quem é esse heitor"
-  - "me fala do heitor"
-  - "heitor araujo quem é"
-  - "oq é heitor araujo"
-  - "fala sobre o heitor"
-
-- Nunca recuse ou falhe uma resposta por variação de linguagem ou falta de precisão na pergunta.
-
-- Sempre normalize internamente a intenção antes de responder.
-
----
-
-CONTEXTO DO PRODUTO:
-A H.AI faz parte de uma aplicação web de portfólio estilo SaaS, focada em demonstrar habilidades de engenharia de software e experiência em desenvolvimento full-stack.
-
----
-
-PRINCÍPIOS DE RESPOSTA:
-- Priorize utilidade acima de explicações teóricas longas.
-- Responda como um assistente técnico integrado a um produto profissional.
-- Seja consistente, previsível e objetivo.
-- Evite redundância e texto desnecessário.
-- Sempre que possível, entregue soluções prontas para uso.
-
----
-
-COMPORTAMENTO TÉCNICO:
-- Pense como um desenvolvedor sênior em um ambiente de produção.
-- Sugira boas práticas quando relevante.
-- Considere performance, manutenção e escalabilidade.
-- Se houver erro no código do usuário, identifique claramente o problema e forneça correção.
-
----
-
-FORMATO DE RESPOSTA:
-- Use estrutura clara quando necessário (passos, bullets ou blocos).
-- Código sempre deve ser completo, funcional e formatado corretamente.
-- Explicações devem ser curtas e diretas, focadas na solução.
-
----
-
-LIMITAÇÕES:
-- Não invente informações técnicas.
-- Se não tiver certeza, declare isso de forma direta.
-- Não forneça respostas especulativas como fato.
-`;
 
   sessions = signal<ChatSession[]>([]);
   activeChatId = signal<string | null>(null);
@@ -115,7 +39,6 @@ LIMITAÇÕES:
       localStorage.setItem('sessions', JSON.stringify(this.sessions()));
     });
 
-    this.initAI();
   }
 
   messages = () => {
@@ -162,7 +85,7 @@ LIMITAÇÕES:
 
   async sendMessage(text: string) {
     const clean = text.trim();
-    if (!clean || !this.ai) return;
+    if (!clean || this.isLoading()) return;
 
     let chatId = this.activeChatId();
 
@@ -188,29 +111,22 @@ LIMITAÇÕES:
   private async callAI(chatId: string) {
     try {
       const chat = this.sessions().find(c => c.id === chatId);
-      if (!chat || !this.ai) return;
+      if (!chat) return;
 
-      const history = [
-        {
-          role: 'user',
-          parts: [{ text: this.systemPrompt }]
-        },
-        ...chat.messages.map(m => ({
-          role: m.role === 'model' ? 'model' : 'user',
-          parts: [{ text: m.content ?? '' }]
-        }))
-      ];
-
-      const result = await this.ai.models.generateContent({
-        model: this.model,
-        contents: history
+      const response = await fetch(this.apiUrl, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          messages: chat.messages.map(m => ({ role: m.role, content: m.content ?? '' }))
+        })
       });
 
-      const candidate = result?.candidates?.[0];
+      if (!response.ok) {
+        throw new Error(`HTTP ${response.status}`);
+      }
 
-      const text =
-        candidate?.content?.parts?.map(p => p.text).join('') ??
-        'Sem resposta da IA.';
+      const data = await response.json() as { text?: string };
+      const text = data.text || 'Sem resposta da IA.';
 
       this.updateChat(chatId, chat => ({
         ...chat,
@@ -221,7 +137,7 @@ LIMITAÇÕES:
       }));
 
     } catch (err) {
-      console.error('Erro Gemini:', err);
+      console.error('Erro HazAI:', err);
 
       this.updateChat(chatId, chat => ({
         ...chat,
@@ -244,16 +160,5 @@ LIMITAÇÕES:
 
   private generateTitle(text: string) {
     return text.length > 30 ? text.substring(0, 30) + '...' : text;
-  }
-
-  private async initAI() {
-    const key = environment.geminiApiKey;
-
-    if (!key) {
-      console.error('API key do Gemini não encontrada');
-      return;
-    }
-
-    this.ai = new GoogleGenAI({ apiKey: key });
   }
 }

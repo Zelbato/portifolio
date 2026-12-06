@@ -6,7 +6,7 @@ Portfólio profissional de Heitor Araujo, Desenvolvedor Full Stack. É uma aplic
 
 - **Seções do portfólio:** apresentação (hero), sobre, linha do tempo profissional, competências, projetos e contato.
 - **HazAI, assistente de IA:**
-  - Chat integrado ao modelo `gemini-2.5-flash`, pelo SDK `@google/genai`.
+  - Chat integrado ao modelo `gemini-2.5-flash`, por uma função serverless (`api/chat.js`) que guarda a chave no servidor.
   - Várias conversas, com histórico salvo no `localStorage`.
   - Respostas em Markdown (`marked`), com destaque de código (`highlight.js`).
 - **Animações:** feitas com a biblioteca `motion`.
@@ -20,19 +20,21 @@ Portfólio profissional de Heitor Araujo, Desenvolvedor Full Stack. É uma aplic
 | Framework | Angular 19 (componentes standalone, signals) |
 | Linguagem | TypeScript 5.7 |
 | Estilo | SCSS |
-| IA | Google Gemini (`@google/genai`) |
+| IA | Google Gemini (API REST, via função serverless da Vercel) |
 | Conteúdo | marked, highlight.js |
 | Testes | Karma + Jasmine |
-| Deploy | Vercel (rewrite de SPA em `vercel.json`) |
+| Deploy | Vercel (SPA + função em `api/`) |
 
 ## Estrutura
 
 ```
+api/
+└── chat.js         # Função serverless que conversa com o Gemini
 src/app/
 ├── pages/          # Seções: hero, about, timeline, skills, project, cta (com chat-box), blog-section
 ├── shared/         # Header e footer
 ├── service/        # chat.service.ts (HazAI / Gemini) e blog.service.ts
-├── environment.ts  # Configuração local (chave da API do Gemini)
+├── environment.ts  # Configuração por ambiente
 └── app.config.ts   # Providers da aplicação
 ```
 
@@ -51,9 +53,12 @@ Build de produção:
 npm run build      # saída em dist/
 ```
 
-### Chave do Gemini
+### Chave do Gemini (HazAI)
 
-A HazAI precisa de uma chave da API do Google Gemini, que você gera no [Google AI Studio](https://aistudio.google.com/apikey). Coloque-a em `geminiApiKey`, nos arquivos `src/app/environment.ts` e `src/app/environment.prod.ts`. Não faça commit da chave real.
+A chave **não fica no código do front-end**. O chat chama a função serverless `api/chat.js`, que roda na Vercel e lê a chave da variável de ambiente `GEMINI_API_KEY`.
+
+- **Produção:** no painel da Vercel, abra Project → Settings → Environment Variables e crie `GEMINI_API_KEY`. A chave é gerada no [Google AI Studio](https://aistudio.google.com/apikey).
+- **Local, com o chat funcionando:** copie `.env.example` para `.env.local`, preencha a chave e rode `npx vercel dev`. Com `npm start` o site abre normalmente, mas o chat não responde, porque a rota `/api/chat` só existe na Vercel.
 
 ## Autor
 
