@@ -1,59 +1,63 @@
-# PortifolioWeb
+# Portfólio — Heitor Araujo
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.24.
+Portfólio profissional de Heitor Araujo, Desenvolvedor Full Stack. É uma aplicação Angular de página única que apresenta trajetória, competências e projetos. Inclui a **HazAI**, uma assistente de IA integrada ao Google Gemini.
 
-## Development server
+## Funcionalidades
 
-To start a local development server, run:
+- **Seções do portfólio:** apresentação (hero), sobre, linha do tempo profissional, competências, projetos e contato.
+- **HazAI, assistente de IA:**
+  - Chat integrado ao modelo `gemini-2.5-flash`, pelo SDK `@google/genai`.
+  - Várias conversas, com histórico salvo no `localStorage`.
+  - Respostas em Markdown (`marked`), com destaque de código (`highlight.js`).
+- **Animações:** feitas com a biblioteca `motion`.
+- **Ícones:** `lucide-angular`.
+- **Layout responsivo**, com tema escuro.
 
-```bash
-ng serve
+## Stack
+
+| Camada | Tecnologias |
+| --- | --- |
+| Framework | Angular 19 (componentes standalone, signals) |
+| Linguagem | TypeScript 5.7 |
+| Estilo | SCSS |
+| IA | Google Gemini (`@google/genai`) |
+| Conteúdo | marked, highlight.js |
+| Testes | Karma + Jasmine |
+| Deploy | Vercel (rewrite de SPA em `vercel.json`) |
+
+## Estrutura
+
+```
+src/app/
+├── pages/          # Seções: hero, about, timeline, skills, project, cta (com chat-box), blog-section
+├── shared/         # Header e footer
+├── service/        # chat.service.ts (HazAI / Gemini) e blog.service.ts
+├── environment.ts  # Configuração local (chave da API do Gemini)
+└── app.config.ts   # Providers da aplicação
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Como rodar
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+Pré-requisitos: Node.js 18.19 ou superior e npm.
 
 ```bash
-ng generate component component-name
+npm install
+npm start          # http://localhost:4200
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Build de produção:
 
 ```bash
-ng generate --help
+npm run build      # saída em dist/
 ```
 
-## Building
+### Chave do Gemini
 
-To build the project run:
+A HazAI precisa de uma chave da API do Google Gemini, que você gera no [Google AI Studio](https://aistudio.google.com/apikey). Coloque-a em `geminiApiKey`, nos arquivos `src/app/environment.ts` e `src/app/environment.prod.ts`. Não faça commit da chave real.
 
-```bash
-ng build
-```
+## Autor
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+**Heitor Araujo** — Desenvolvedor Full Stack (Angular, TypeScript, Ionic, PHP, Laravel e Java)
 
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+- LinkedIn: [heitor-araujo-software-developer](https://www.linkedin.com/in/heitor-araujo-software-developer/)
+- GitHub: [Zelbato](https://github.com/Zelbato)
