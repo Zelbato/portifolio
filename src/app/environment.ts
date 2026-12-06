@@ -1,4 +1,6 @@
 export const environment = {
     production: false,
-    geminiApiKey: 'AIzaSyDk7frkmLHaWr2L1zrhIqi7rRjQR-haRg4'
+    // HazAI desativada. Para reativar, coloque aqui uma chave do Gemini
+    // e NÃO faça commit dela (gere em https://aistudio.google.com/apikey).
+    geminiApiKey: ''
 };

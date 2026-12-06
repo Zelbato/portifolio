@@ -1,7 +1,9 @@
 import { Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { LucideAngularModule, Terminal, Brain } from 'lucide-angular';
-import { ChatService } from '../../service/chat.service';
+import { LucideAngularModule, Terminal } from 'lucide-angular';
+// HazAI desativada: descomente para reativar o chat
+// import { Brain } from 'lucide-angular';
+// import { ChatService } from '../../service/chat.service';
 
 @Component({
   selector: 'app-cta',
@@ -13,13 +15,14 @@ import { ChatService } from '../../service/chat.service';
 export class CtaComponent {
 
   readonly terminal = Terminal;
-  readonly brain = Brain;
-
-  constructor(
-    private chatService: ChatService
-  ) { }
-
-openChat() {
-  this.chatService.isChatOpen.set(true);
-}
+  // HazAI desativada: descomente para reativar o chat
+  // readonly brain = Brain;
+  //
+  // constructor(
+  //   private chatService: ChatService
+  // ) { }
+  //
+  // openChat() {
+  //   this.chatService.isChatOpen.set(true);
+  // }
 }
