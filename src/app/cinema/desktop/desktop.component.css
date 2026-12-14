@@ -1,0 +1,6 @@
+a{color:inherit;text-decoration:none}
+.ds{font-family:'Instrument Serif',Georgia,serif;font-weight:400}
+.k{font:600 11px Inter,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#7F9BE0}
+.sc{position:absolute;inset:0;padding:110px 96px 120px;box-sizing:border-box}
+.chip{font:500 12px Inter,sans-serif;padding:7px 12px;border:1px solid #23304D;border-radius:999px;color:#C9D4EC}
+.btn{min-height:48px;padding:0 22px;border-radius:999px;font:600 14px Inter,sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:10px}

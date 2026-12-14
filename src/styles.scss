@@ -1,33 +1,13 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap');
 
-html {
-    scroll-behavior: smooth;
-    scroll-padding-top: 96px;
-}
-
-* {
-    font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
-    box-sizing: border-box;
-    padding: 0;
-    margin: 0;
-}
-
+html,
 body {
-    background: #010b13;
-    color: #ffffff;
-    overflow-x: hidden;
-}
-
-img {
-    max-width: 100%;
-    display: block;
-}
-
-@media (max-width: 640px) {
-    body.project-modal-open .navbar {
-        opacity: 0;
-        visibility: hidden;
-        pointer-events: none;
-        transform: translateY(-120%);
-    }
+    margin: 0;
+    height: 100%;
+    overflow: hidden;
+    background: #05070C;
+    color: #F3F5FA;
+    font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overscroll-behavior: none;
 }

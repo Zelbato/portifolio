@@ -1,0 +1,188 @@
+<div (wheel)="v.wheel($event)" (pointerdown)="v.pdown($event)" (pointermove)="v.pmove($event)" (pointerup)="v.pup($event)" (pointercancel)="v.pup($event)" style="position: relative; width: 100%; height: 100%; overflow: hidden; background: #05070C; color: #F3F5FA; font-family: Inter, sans-serif; touch-action: none; user-select: none">
+
+<div aria-hidden="true" [style]="v.glow"></div>
+
+<!-- topo -->
+<header style="position: absolute; top: 0; left: 0; right: 0; z-index: 20; display: flex; justify-content: space-between; align-items: center; padding: 30px 96px">
+<button (click)="v.G.s0($event)" style="background: none; border: 0; color: #F3F5FA; cursor: pointer; font: 600 15px Inter, sans-serif; display: flex; align-items: center; gap: 10px; padding: 0"><span class="ds" style="font-size: 28px; font-style: italic">H.</span>heitor araujo</button>
+<div style="display: flex; align-items: center; gap: 14px">
+<span style="display: flex; align-items: center; gap: 8px; font: 500 13px Inter, sans-serif; color: #C9D4EC"><span style="width: 8px; height: 8px; border-radius: 50%; background: #4C7DFF; box-shadow: 0 0 12px #4C7DFF"></span>Disponível para freelas</span>
+<button (click)="v.G.s8($event)" class="btn" style="border: 1px solid #F3F5FA; background: none; color: #F3F5FA; min-height: 42px">Contato</button>
+</div>
+</header>
+
+<!-- CENA 0 · HERO -->
+<section class="sc" [style]="v.S.s0">
+<div [style]="'position: absolute; right: 96px; top: 110px; width: 470px; height: 600px; border-radius: 28px; overflow: hidden; box-shadow: 0 0 0 1px #1D2A47, 0 40px 120px rgba(76,125,255,.28); ' + (v.heroImg)">
+<img src="assets/img/heitor-foto.jpg" alt="Heitor Araujo" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; display: block; filter: contrast(1.05) saturate(.9)">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,7,12,0) 55%, rgba(5,7,12,.85))"></div>
+<div style="position: absolute; left: 24px; bottom: 22px; right: 24px; display: flex; justify-content: space-between; align-items: flex-end"><div><div class="k" style="color: #C9D4EC">autônomo · 2026</div><div style="font: 600 18px Inter, sans-serif; margin-top: 4px">Desenvolvedor Full Stack</div></div><span class="ds" style="font-size: 40px; font-style: italic">01</span></div>
+</div>
+<div style="position: relative; z-index: 2; margin-top: 40px">
+<div class="k">portfólio · edição 2026</div>
+<h1 class="ds" style="margin: 18px 0 0; font-size: 196px; line-height: .82; letter-spacing: -0.035em">Heitor<br>Araujo<span style="color: #4C7DFF">.</span></h1>
+<p class="ds" style="margin: 22px 0 0; font-size: 46px; font-style: italic; color: #C9D4EC">Full Stack, do layout à API.</p>
+<div style="display: flex; gap: 12px; margin-top: 30px">
+<button (click)="v.G.s5($event)" class="btn" style="border: 0; background: #F3F5FA; color: #05070C">Ver projetos <span>→</span></button>
+<button (click)="v.G.s1($event)" class="btn" style="border: 1px solid #2A3757; background: none; color: #F3F5FA">Role para começar ↓</button>
+</div>
+</div>
+<div style="position: absolute; left: 96px; right: 620px; bottom: 120px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid #1D2A47; padding-top: 20px">
+<div><div class="ds" style="font-size: 52px; line-height: 1">13</div><div style="font-size: 13px; color: #8E9AB5; margin-top: 4px">ferramentas</div></div>
+<div><div class="ds" style="font-size: 52px; line-height: 1">4</div><div style="font-size: 13px; color: #8E9AB5; margin-top: 4px">projetos</div></div>
+<div><div class="ds" style="font-size: 52px; line-height: 1">3</div><div style="font-size: 13px; color: #8E9AB5; margin-top: 4px">acadêmicos</div></div>
+<div><div class="ds" style="font-size: 52px; line-height: 1">1</div><div style="font-size: 13px; color: #8E9AB5; margin-top: 4px">produto no ar</div></div>
+</div>
+</section>
+
+<!-- CENA 1 · MANIFESTO -->
+<section class="sc" [style]="(v.S.s1) + '; display: flex; flex-direction: column; justify-content: center'">
+<div class="k" style="margin-bottom: 26px">manifesto</div>
+@for (m of v.mani; track $index) {<div class="ds" [style]="m.css">{{ m.t }}</div>}
+<p style="margin: 34px 0 0; max-width: 620px; font-size: 18px; line-height: 1.65; color: #A9B4CC">Interfaces em Angular, APIs em Laravel e tudo o que liga uma coisa à outra — com foco em performance, organização e escalabilidade.</p>
+</section>
+
+<!-- CENA 2 · MÉTODO -->
+<section class="sc" [style]="v.S.s2">
+<div class="k">método</div>
+<h2 class="ds" style="margin: 14px 0 0; font-size: 84px; line-height: .95">Três camadas,<br><i style="color: #C9D4EC">um sistema.</i></h2>
+<svg width="1248" height="420" viewBox="0 0 1248 420" style="position: absolute; left: 96px; top: 330px" aria-hidden="true">
+<path d="M0 300 C 180 300, 220 120, 380 120 S 600 330, 760 300 S 980 90, 1248 110" fill="none" stroke="#1D2A47" stroke-width="2"></path>
+<path d="M0 300 C 180 300, 220 120, 380 120 S 600 330, 760 300 S 980 90, 1248 110" fill="none" stroke="#4C7DFF" stroke-width="3" stroke-linecap="round" stroke-dasharray="1700" [attr.stroke-dashoffset]="v.pathOff" style="filter: drop-shadow(0 0 8px rgba(76,125,255,.8))"></path>
+</svg>
+@for (n of v.nodes; track $index) {
+<div [style]="n.css"><div class="ds" style="font-size: 54px; line-height: 1; color: #4C7DFF">{{ n.r }}</div><div style="font: 700 20px Inter, sans-serif; margin-top: 6px">{{ n.t }}</div><div style="font-size: 14px; line-height: 1.55; color: #A9B4CC; margin-top: 6px">{{ n.d }}</div><div style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px">@for (g of n.tags; track $index) {<span class="chip">{{ g }}</span>}</div></div>
+}
+</section>
+
+<!-- CENA 3 · STACK -->
+<section class="sc" [style]="v.S.s3">
+<div aria-hidden="true" class="ds" [style]="v.marq">Angular · Laravel · TypeScript · Ionic · Java · Spring Boot · Docker · Angular · Laravel · TypeScript · Ionic ·</div>
+<div style="position: relative; width: 560px; z-index: 2">
+<div class="k">ferramentas</div>
+<h2 class="ds" style="margin: 14px 0 0; font-size: 84px; line-height: .95">Minha caixa<br><i style="color: #C9D4EC">de ferramentas.</i></h2>
+<div role="tablist" aria-label="Camadas" style="display: flex; gap: 6px; margin-top: 30px; flex-wrap: wrap">
+@for (L of v.layers; track $index) {<button role="tab" (click)="L.pick($event)" [style]="L.tab">{{ L.n }} · {{ L.t }}</button>}
+</div>
+<p style="margin: 22px 0 14px; font-size: 16px; line-height: 1.6; color: #A9B4CC; min-height: 52px">{{ v.lay.d }}</p>
+<div style="display: flex; flex-direction: column">
+@for (t of v.lay.tools; track $index) {<div [style]="t.css"><span style="width: 8px; height: 8px; border-radius: 50%; background: #4C7DFF; box-shadow: 0 0 10px #4C7DFF; flex-shrink: 0"></span><span style="font: 600 19px Inter, sans-serif; width: 160px; flex-shrink: 0">{{ t.n }}</span><span style="font-size: 14.5px; color: #A9B4CC; flex: 1">{{ t.u }}</span>@if (t.core) {<span class="chip" style="border-color: #2F4B8F; color: #7F9BE0; font-size: 11px">núcleo</span>}</div>}
+</div>
+</div>
+<div style="position: absolute; left: 760px; top: 140px; width: 600px; height: 620px; perspective: 1800px">
+<div style="position: absolute; left: 300px; top: 470px; width: 0; height: 0; transform-style: preserve-3d; transform: rotateX(58deg) rotateZ(-42deg)">
+@for (L of v.layers; track $index) {
+<button (click)="L.pick($event)" [attr.aria-label]="L.t" [style]="L.plate"><span [style]="'font: 600 11px Inter, sans-serif; letter-spacing: .2em; text-transform: uppercase; color: ' + (L.kc)">camada {{ L.n }}</span><span class="ds" style="font-size: 38px; line-height: 1; color: #F3F5FA; margin-top: 6px">{{ L.t }}</span><span style="font: 500 13px Inter, sans-serif; color: #A9B4CC; margin-top: 10px; line-height: 1.5">{{ L.names }}</span></button>
+}
+</div>
+</div>
+</section>
+
+<!-- CENA 4 · NEWCAREERS -->
+<section class="sc" [style]="v.S.s4">
+<div style="display: grid; grid-template-columns: 400px 1fr; gap: 50px; height: 100%">
+<div style="display: flex; flex-direction: column; justify-content: center">
+<div class="k">obra principal · produto próprio</div>
+<h2 class="ds" style="margin: 14px 0 0; font-size: 88px; line-height: .92">NewCareers</h2>
+<p class="ds" style="margin: 8px 0 0; font-size: 28px; font-style: italic; color: #C9D4EC">do TCC ao produto.</p>
+<p style="margin: 18px 0 0; font-size: 15px; line-height: 1.65; color: #A9B4CC">Plataforma de teste vocacional: a pessoa responde e recebe um resultado personalizado com áreas, profissões e cursos — em poucos minutos, 100% online e gratuito.</p>
+<div style="display: flex; gap: 6px; margin-top: 22px">
+<button (click)="v.v1($event)" [style]="v.vbtn1">v1 · 2024 · TCC</button>
+<button (click)="v.v2($event)" [style]="v.vbtn2">v2 · hoje</button>
+</div>
+<div style="margin-top: 16px; padding: 16px 18px; border: 1px solid #1D2A47; border-radius: 16px; background: #0A0F1C">
+<div style="font: 600 15px Inter, sans-serif">{{ v.ver.t }}</div>
+<div style="font-size: 14px; line-height: 1.6; color: #A9B4CC; margin-top: 6px">{{ v.ver.d }}</div>
+<div style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px">@for (g of v.ver.s; track $index) {<span class="chip">{{ g }}</span>}</div>
+</div>
+</div>
+<div style="position: relative">
+<div style="position: absolute; left: 0; top: 70px; display: flex; gap: 8px"><span class="chip" style="border-color: #4C7DFF; color: #F3F5FA">● desktop + mobile</span><span class="chip">Angular</span><span class="chip">Laravel</span><span class="chip">Docker</span></div>
+<div [style]="v.deskCss"><div style="height: 30px; background: #E9EDF6; display: flex; align-items: center; gap: 6px; padding: 0 12px"><span style="width: 9px; height: 9px; border-radius: 50%; background: #B9C2D6"></span><span style="width: 9px; height: 9px; border-radius: 50%; background: #B9C2D6"></span><span style="width: 9px; height: 9px; border-radius: 50%; background: #B9C2D6"></span><span style="margin-left: 12px; font: 11px Inter, sans-serif; color: #5C6A86">newcareers</span></div><img src="assets/img/newcareers-desktop.jpg" alt="NewCareers desktop" style="width: 100%; display: block"></div>
+<div [style]="v.phoneCss"><img src="assets/img/newcareers-mobile.jpg" alt="NewCareers mobile" style="width: 100%; display: block; border-radius: 26px"></div>
+</div>
+</div>
+</section>
+
+<!-- CENA 5 · PROJETOS -->
+<section class="sc" [style]="v.S.s5">
+<div style="display: flex; justify-content: space-between; align-items: flex-end; position: relative; z-index: 2">
+<div><div class="k">projetos</div><h2 class="ds" style="margin: 14px 0 0; font-size: 84px; line-height: .95">Seis trabalhos, <i style="color: #C9D4EC">uma curva.</i></h2></div>
+<p style="margin: 0; width: 330px; font-size: 15px; line-height: 1.6; color: #A9B4CC">A galeria gira quando você chega. Projetos pessoais, para empresa e da faculdade.</p>
+</div>
+<div style="position: absolute; left: 0; right: 0; top: 330px; height: 420px; perspective: 1400px">
+<div [style]="'position: absolute; left: 50%; top: 0; width: 0; height: 420px; transform-style: preserve-3d; ' + (v.ringCss)">
+@for (p of v.proj; track $index) {
+<div [style]="p.css">
+<div style="display: flex; justify-content: space-between"><span class="k" [style]="'color: ' + (p.kc)">{{ p.cat }}</span><span class="ds" style="font-size: 30px; font-style: italic; color: #4C7DFF">{{ p.n }}</span></div>
+<div class="ds" style="font-size: 40px; line-height: 1; margin-top: auto">{{ p.t }}</div>
+<div style="font-size: 13.5px; line-height: 1.55; color: #A9B4CC; margin-top: 10px">{{ p.d }}</div>
+<div style="font: 500 12px Inter, sans-serif; color: #C9D4EC; margin-top: 14px; padding-top: 12px; border-top: 1px solid #23304D">{{ p.s }}</div>
+</div>
+}
+</div>
+</div>
+</section>
+
+<!-- CENA 6 · TRAJETÓRIA -->
+<section class="sc" [style]="v.S.s6">
+<div class="k">trajetória</div>
+<h2 class="ds" style="margin: 14px 0 0; font-size: 84px; line-height: .95">Do suporte<br><i style="color: #C9D4EC">ao full stack.</i></h2>
+<div style="position: absolute; left: 96px; right: 96px; top: 470px; height: 2px; background: #1D2A47"><div [style]="v.trajBar"></div></div>
+<div style="position: absolute; left: 96px; right: 96px; top: 400px; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 20px">
+@for (j of v.traj; track $index) {
+<div [style]="j.css"><div class="ds" style="font-size: 44px; line-height: 1">{{ j.y }}</div><div [style]="'width: 14px; height: 14px; border-radius: 50%; margin: 18px 0 22px; ' + (j.dot)"></div><div style="font: 700 17px Inter, sans-serif">{{ j.t }}</div><div style="font-size: 14px; line-height: 1.55; color: #A9B4CC; margin-top: 6px">{{ j.d }}</div></div>
+}
+</div>
+</section>
+
+<!-- CENA 7 · FAQ -->
+<section class="sc" [style]="v.S.s7">
+<div style="display: grid; grid-template-columns: 420px 1fr; gap: 80px">
+<div><div class="k">perguntas</div><h2 class="ds" style="margin: 14px 0 0; font-size: 84px; line-height: .95">O que me<br><i style="color: #C9D4EC">perguntam.</i></h2></div>
+<div style="display: flex; flex-direction: column; margin-top: 6px">
+@for (f of v.faq; track $index) {
+<div style="border-top: 1px solid #1D2A47; padding: 18px 0">
+<button (click)="f.tog($event)" style="width: 100%; display: flex; justify-content: space-between; align-items: center; background: none; border: 0; color: #F3F5FA; cursor: pointer; font: 600 19px Inter, sans-serif; text-align: left; padding: 0; min-height: 44px"><span>{{ f.q }}</span><span [style]="f.ic">+</span></button>
+@if (f.open) {<p style="margin: 10px 0 0; max-width: 640px; font-size: 16px; line-height: 1.65; color: #A9B4CC">{{ f.a }}</p>}
+</div>
+}
+</div>
+</div>
+</section>
+
+<!-- CENA 8 · CONTATO -->
+<section class="sc" [style]="(v.S.s8) + '; display: flex; flex-direction: column; justify-content: center'">
+<div class="k">contato</div>
+<h2 class="ds" style="margin: 18px 0 0; font-size: 190px; line-height: .82; letter-spacing: -0.03em">Vamos<br><i style="color: #4C7DFF">conversar?</i></h2>
+<div style="display: flex; justify-content: space-between; align-items: flex-end; margin-top: 46px">
+<p style="margin: 0; width: 520px; font-size: 18px; line-height: 1.6; color: #A9B4CC">Projetos, freelas ou uma vaga. Se é para construir algo completo, do layout à API, me chama.</p>
+<div style="display: flex; gap: 10px">
+<a href="mailto:contato.heitoraraujo&#64;gmail.com" class="btn" style="background: #F3F5FA; color: #05070C">Enviar e-mail →</a>
+<a href="https://linkedin.com/in/heitor-araujo-9693a92a0" target="_blank" rel="noopener" class="btn" style="border: 1px solid #2A3757; color: #F3F5FA">LinkedIn</a>
+<a href="https://github.com/Zelbato" target="_blank" rel="noopener" class="btn" style="border: 1px solid #2A3757; color: #F3F5FA">GitHub</a>
+<a href="https://www.instagram.com/heitoraraujo.dev/" target="_blank" rel="noopener" class="btn" style="border: 1px solid #2A3757; color: #F3F5FA">&#64;heitoraraujo.dev</a>
+</div>
+</div>
+<button (click)="v.G.s0($event)" style="position: absolute; left: 96px; bottom: 130px; background: none; border: 0; color: #8E9AB5; font: 500 13px Inter, sans-serif; cursor: pointer; padding: 0; min-height: 44px">↑ voltar ao início</button>
+</section>
+
+<!-- linha do tempo -->
+<nav aria-label="Cenas" style="position: absolute; left: 96px; right: 96px; bottom: 34px; z-index: 20">
+<div style="display: flex; gap: 4px">
+@for (b of v.tl; track $index) {<button (click)="b.go($event)" [style]="b.css"><span [style]="b.fill"></span><span style="position: relative">{{ b.l }}</span></button>}
+</div>
+<div style="display: flex; justify-content: space-between; margin-top: 8px; font: 500 11px Inter, sans-serif; color: #5C6A86"><span>role, arraste ou clique numa cena</span><span>{{ v.sceneLabel }}</span></div>
+</nav>
+
+<!-- loading -->
+<div [style]="v.loadCss">
+<div style="position: absolute; left: 50%; top: 46%; transform: translate(-50%, -50%); width: 360px; height: 360px">
+<svg width="360" height="360" viewBox="0 0 360 360" aria-hidden="true"><circle cx="180" cy="180" r="150" fill="none" stroke="#111A2E" stroke-width="2"></circle><circle cx="180" cy="180" r="150" fill="none" stroke="#4C7DFF" stroke-width="3" stroke-linecap="round" stroke-dasharray="942.5" [attr.stroke-dashoffset]="v.ringOff" transform="rotate(-90 180 180)" style="filter: drop-shadow(0 0 10px rgba(76,125,255,.9))"></circle></svg>
+<div style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center"><div style="display: flex">@for (l of v.letters; track $index) {<span class="ds" [style]="l.css">{{ l.c }}</span>}</div></div>
+</div>
+<div class="ds" style="position: absolute; left: 96px; bottom: 60px; font-size: 160px; line-height: .8">{{ v.pct }}<span style="font-size: 60px; color: #4C7DFF">%</span></div>
+<div class="k" style="position: absolute; right: 96px; bottom: 76px">heitor araujo · full stack · carregando</div>
+</div>
+
+</div>
