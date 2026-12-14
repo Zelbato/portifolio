@@ -48,7 +48,7 @@ export class Logic extends DCLogic {
     // método
     var mp = sub(2), pathOff = (1700 * (1 - cl(mp * 1.05, 0, 1))).toFixed(1);
     var nd = [['I', 'Base técnica', 'Arquitetura e código organizado, fácil de manter e escalar.', ['Arquitetura', 'Clean Code'], 96, 520, 0.18], ['II', 'Interface', 'Angular componentizado e responsivo, com UX clara.', ['Angular', 'UI', 'UX'], 520, 380, 0.45], ['III', 'Back-end', 'APIs REST em Laravel, regras de negócio e autenticação.', ['Laravel', 'API REST'], 960, 360, 0.75]];
-    var nodes = nd.map(function (n) { var a = cl((mp * 1.05 - n[6]) * 4, 0, 1); return { r: n[0], t: n[1], d: n[2], tags: n[3], css: 'position:absolute;left:' + n[4] + 'px;top:' + n[5] + 'px;width:300px;padding:20px 22px;border-radius:20px;background:#0A0F1C;border:1px solid #1D2A47;box-shadow:0 30px 60px rgba(0,0,0,.5);opacity:' + a.toFixed(3) + ';transform:translateY(' + ((1 - a) * 24).toFixed(1) + 'px)' }; });
+    var nodes = nd.map(function (n) { var a = cl((mp * 1.05 - n[6]) * 4, 0, 1); return { r: n[0], t: n[1], d: n[2], tags: n[3], css: 'position:absolute;left:calc(96px + (100% - 192px) * ' + ((n[4] - 96) / 1248).toFixed(4) + ');top:' + n[5] + 'px;width:300px;padding:20px 22px;border-radius:20px;background:#0A0F1C;border:1px solid #1D2A47;box-shadow:0 30px 60px rgba(0,0,0,.5);opacity:' + a.toFixed(3) + ';transform:translateY(' + ((1 - a) * 24).toFixed(1) + 'px)' }; });
     // stack
     var LY = [
       ['01', 'Interface', 'O que a pessoa vê e toca: telas componentizadas, responsivas e bem tipadas.', [['Angular', 'Interfaces e aplicações web', 1], ['TypeScript', 'Estrutura, tipagem e manutenção', 1], ['Tailwind CSS', 'Interfaces modernas e responsivas', 0], ['SCSS', 'Estilização avançada e organizada', 0], ['JavaScript', 'Interatividade e lógica no navegador', 0]]],
@@ -92,8 +92,8 @@ export class Logic extends DCLogic {
       S: S, G: G, mani: mani, pathOff: pathOff, nodes: nodes, layers: layers, lay: lay, marq: marq, proj: proj, traj: traj, faq: faq, tl: tl, letters: letters,
       ver: V, vbtn1: vb(st.ver === 1), vbtn2: vb(st.ver === 2), v1: function () { self.setState({ ver: 1 }); }, v2: function () { self.setState({ ver: 2 }); },
       heroImg: 'transform:translateY(' + (-(s) * 60).toFixed(1) + 'px) scale(' + (1 + Math.min(1, s) * 0.06).toFixed(3) + ')',
-      deskCss: 'position:absolute;left:0;top:130px;width:660px;border-radius:14px;overflow:hidden;box-shadow:0 40px 100px rgba(0,0,0,.6),0 0 0 1px #23304D;transform:translateX(' + ((1 - np) * 60).toFixed(1) + 'px)',
-      phoneCss: 'position:absolute;left:560px;top:215px;width:200px;padding:8px;background:#0A0F1C;border-radius:34px;box-shadow:0 40px 100px rgba(0,0,0,.7),0 0 0 1px #2A3757;transform:translateY(' + ((1 - np) * 80).toFixed(1) + 'px)',
+      deskCss: 'position:absolute;left:0;top:130px;width:min(83%, 1100px);border-radius:14px;overflow:hidden;box-shadow:0 40px 100px rgba(0,0,0,.6),0 0 0 1px #23304D;transform:translateX(' + ((1 - np) * 60).toFixed(1) + 'px)',
+      phoneCss: 'position:absolute;left:calc(min(83%, 1100px) - min(12.5%, 105px));top:215px;width:min(25%, 210px);padding:8px;background:#0A0F1C;border-radius:34px;box-shadow:0 40px 100px rgba(0,0,0,.7),0 0 0 1px #2A3757;transform:translateY(' + ((1 - np) * 80).toFixed(1) + 'px)',
       ringCss: 'transform:translateZ(-' + 760 + 'px) rotateY(' + rot.toFixed(2) + 'deg)',
       trajBar: 'height:2px;background:#4C7DFF;box-shadow:0 0 12px #4C7DFF;width:' + (cl(tp, 0, 1) * 100).toFixed(1) + '%',
       glow: 'position:absolute;left:' + (900 - s * 90).toFixed(0) + 'px;top:-300px;width:1100px;height:1100px;border-radius:50%;background:radial-gradient(circle,rgba(31,79,184,.32),rgba(31,79,184,0) 62%);pointer-events:none',

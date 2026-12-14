@@ -5,7 +5,7 @@ import { CinemaMobileComponent } from './mobile/mobile.component';
 /**
  * Palco do portfólio. O layout foi desenhado em 1440×900 (computador) e
  * 390×844 (celular); aqui ele é escalado para caber na tela, e a largura ou
- * a altura que sobra é preenchida pelo palco, com o conteúdo centralizado.
+ * a altura que sobra é ocupada pelo próprio layout, de ponta a ponta.
  */
 @Component({
   selector: 'app-cinema',
@@ -44,7 +44,7 @@ export class CinemaComponent {
     this.k = Math.min(vw / bw, vh / bh);
     this.w = vw / this.k;
     this.h = vh / this.k;
-    this.cw = Math.min(this.w, this.mobile ? 460 : 1600);
+    this.cw = this.w;
     this.cdr.markForCheck();
   }
 }
