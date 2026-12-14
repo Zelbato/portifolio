@@ -1,9 +1,9 @@
 import { Component } from '@angular/core';
-import { CinemaComponent } from './cinema/cinema.component';
+import { LivroComponent } from './livro/livro.component';
 
 @Component({
   selector: 'app-root',
-  imports: [CinemaComponent],
+  imports: [LivroComponent],
   templateUrl: './app.component.html',
   styleUrl: './app.component.scss'
 })

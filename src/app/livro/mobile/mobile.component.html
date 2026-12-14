@@ -1,0 +1,389 @@
+<div style="position: relative; width: 100%; height: 100%; overflow: hidden; background: #0C0E13; color: #FBFAF6; font-family: Inter, sans-serif">
+
+<header style="position: absolute; top: 0; left: 0; right: 0; height: 54px; display: flex; align-items: center; justify-content: space-between; padding: 0 14px 0 18px; z-index: 50">
+<span style="font: italic 17px 'EB Garamond', serif; color: #E6EBF6">Heitor Araujo, <span style="font-style: normal">Full Stack</span></span>
+<button (click)="v.toggleMenu($event)" aria-label="Capítulos" style="min-height: 44px; padding: 0 14px; border-radius: 22px; border: 1px solid #2C3342; background: #161A22; color: #E6EBF6; font: 500 13px Inter, sans-serif; cursor: pointer">Capítulos ☰</button>
+</header>
+
+<div (pointerdown)="v.pdown($event)" (pointermove)="v.pmove($event)" (pointerup)="v.pup($event)" (pointercancel)="v.pup($event)" style="position: absolute; left: calc(50% - 184px); top: calc(50% - 360px); width: 368px; height: 690px; touch-action: none; user-select: none">
+<div [style]="v.bookT">
+<div aria-hidden="true" style="position: absolute; left: -12px; top: -10px; width: 482px; height: 882px; border-radius: 4px 9px 9px 4px; background-color:#0E2350;background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.035) 0 1px,transparent 1px 3px),repeating-linear-gradient(-45deg,rgba(0,0,0,.08) 0 1px,transparent 1px 3px); box-shadow: 0 30px 60px rgba(0,0,0,.6)"></div>
+<div aria-hidden="true" style="position: absolute; left: -12px; top: -10px; width: 14px; height: 882px; border-radius: 4px 0 0 4px; background: #091835; box-shadow: inset -3px 0 4px rgba(0,0,0,.4)"></div>
+<div aria-hidden="true" [style]="v.stackCss"></div>
+<!-- F0 -->
+<div [style]="(v.F.f0) + ';position:absolute;left:0;top:0;width:460px;height:862px;box-sizing:border-box;overflow:hidden;border-radius:0 6px 6px 0;background-color:#0E2350;background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.035) 0 1px,transparent 1px 3px),repeating-linear-gradient(-45deg,rgba(0,0,0,.08) 0 1px,transparent 1px 3px)'">
+<div style="position: absolute; left: 18px; top: 0; bottom: 0; width: 3px; background: rgba(0,0,0,.35)"></div>
+<div style="position: absolute; left: 40px; right: 20px; top: 20px; bottom: 20px; border: 1px solid rgba(233,237,246,.5)"></div>
+<div style="position: absolute; left: 46px; right: 26px; top: 26px; bottom: 26px; border: 1px solid rgba(233,237,246,.22)"></div>
+<div style="position: relative; height: 100%; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 80px 40px 64px 60px; box-sizing: border-box; font-family: 'EB Garamond', serif; color:#E9EDF6;text-shadow:0 1px 0 rgba(0,0,0,.55),0 -1px 0 rgba(255,255,255,.18)">
+<span style="font-variant: small-caps; letter-spacing: .34em; font-size: 15px">volume i</span>
+<div style="margin-top: 120px; font-variant: small-caps; letter-spacing: .3em; font-size: 19px">heitor</div>
+<h1 class="ds" style="margin: 0; font-size: 104px; line-height: .9; letter-spacing: -0.02em">Araujo</h1>
+<div style="width: 70px; height: 1px; background: rgba(233,237,246,.7); margin: 22px 0 18px"></div>
+<p class="ds" style="margin: 0; font-style: italic; font-size: 42px; line-height: 1">Full Stack</p>
+<p style="margin: 14px 0 0; font-size: 17px; opacity: .9">do layout à API</p>
+<div style="margin-top: auto; display: flex; flex-direction: column; gap: 6px; align-items: center">
+<span style="font-size: 13px; font-variant: small-caps; letter-spacing: .26em; opacity: .9">angular · laravel · edição 2026</span>
+<button (click)="v.next($event)" style="margin-top: 24px; min-height: 48px; padding: 0 24px; border: 1px solid rgba(233,237,246,.6); background: rgba(0,0,0,.12); color: #E9EDF6; font: italic 18px 'EB Garamond', serif; cursor: pointer">abrir o livro →</button>
+</div>
+</div>
+</div>
+<!-- F1 -->
+<div [style]="(v.F.f1) + ';position:absolute;left:0;top:0;width:460px;height:862px;box-sizing:border-box;overflow:hidden;border-radius:0 6px 6px 0;background-color:#0E2350;background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.035) 0 1px,transparent 1px 3px),repeating-linear-gradient(-45deg,rgba(0,0,0,.08) 0 1px,transparent 1px 3px)'">
+<div style="position: absolute; left: 0; top: 10px; bottom: 10px; right: 10px; background-color:#F3F5FA;background-image:repeating-linear-gradient(45deg,rgba(31,79,184,.16) 0 1px,transparent 1px 16px),repeating-linear-gradient(-45deg,rgba(31,79,184,.16) 0 1px,transparent 1px 16px); box-shadow: inset 18px 0 22px -16px rgba(0,0,0,.3)"></div>
+<div style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 240px; padding: 26px 20px; background: #FBFAF6; border: 3px double #1F4FB8; text-align: center; font-family: 'EB Garamond', serif; color: #141414">
+<div class="sc">ex libris</div><div class="ds" style="font-size: 34px; margin-top: 6px">Heitor Araujo</div><div style="font-style: italic; font-size: 14px; color: #555; margin-top: 4px">full stack · volume i</div>
+</div>
+<button (click)="v.next($event)" aria-label="Próxima página" style="position: absolute; right: 24px; bottom: 24px; width: 48px; height: 48px; border: 0; background: none; color: #1F4FB8; font: 22px 'EB Garamond', serif; cursor: pointer">→</button>
+</div>
+<!-- F2 p1 FOLHA DE ROSTO -->
+<div class="pg R" [style]="(v.F.f2) + '; align-items: center; text-align: center'">
+<div style="margin-top: 70px; font-variant: small-caps; letter-spacing: .3em; font-size: 16px">heitor araujo</div>
+<div class="ds" style="margin-top: 140px; font-size: 62px; line-height: .95">Heitor Araujo,<br><i>Full Stack</i></div>
+<div style="margin-top: 18px; font-style: italic; font-size: 20px; color: #333">o livro do meu trabalho, do layout à API</div>
+<div style="color: #1F4FB8; font-size: 24px; margin-top: 30px">⁂</div>
+<div style="margin-top: auto; padding-bottom: 60px; display: flex; flex-direction: column; gap: 4px; font-size: 15px; color: #444"><span class="sc" style="color: #141414">araujo studio</span><span style="font-style: italic">Volume I · Edição 2026</span></div>
+</div>
+<!-- F3 p2 -->
+<div class="pg L" [style]="v.F.f3">
+<div class="rh">heitor araujo, full stack</div>
+<h2 class="ds" style="margin: 0 0 4px; font-size: 48px; text-align: center">Sumário</h2>
+<div style="text-align: center; color: #1F4FB8; margin-bottom: 10px">⁂</div>
+<button class="tr" (click)="v.T.p3($event)" style="padding: 2px 0 2px 34px"><span style="width: 22px; color: #6E6E6E; font-size: 14px"></span><span style="font-size: 16px">Prefácio</span><span class="dots"></span><span style="font-size: 15px">3</span></button><button class="tr" (click)="v.T.p4($event)" style="padding: 7px 0 3px"><span style="width: 34px; color: #1F4FB8; font-variant: small-caps; font-size: 15px">i</span><span style="font-size: 17px; font-variant: small-caps; letter-spacing: .08em">parte quem sou</span><span class="dots"></span><span style="font-size: 15px">4</span></button><button class="tr" (click)="v.T.p5($event)" style="padding: 2px 0 2px 34px"><span style="width: 22px; color: #6E6E6E; font-size: 14px">1</span><span style="font-size: 16px">Trajetória</span><span class="dots"></span><span style="font-size: 15px">5</span></button><button class="tr" (click)="v.T.p6($event)" style="padding: 2px 0 2px 34px"><span style="width: 22px; color: #6E6E6E; font-size: 14px">2</span><span style="font-size: 16px">Perfil do autor</span><span class="dots"></span><span style="font-size: 15px">6</span></button><button class="tr" (click)="v.T.p7($event)" style="padding: 7px 0 3px"><span style="width: 34px; color: #1F4FB8; font-variant: small-caps; font-size: 15px">ii</span><span style="font-size: 17px; font-variant: small-caps; letter-spacing: .08em">parte como trabalho</span><span class="dots"></span><span style="font-size: 15px">7</span></button><button class="tr" (click)="v.T.p8($event)" style="padding: 2px 0 2px 34px"><span style="width: 22px; color: #6E6E6E; font-size: 14px">3</span><span style="font-size: 16px">Método</span><span class="dots"></span><span style="font-size: 15px">8</span></button><button class="tr" (click)="v.T.p9($event)" style="padding: 2px 0 2px 34px"><span style="width: 22px; color: #6E6E6E; font-size: 14px">4</span><span style="font-size: 16px">A stack</span><span class="dots"></span><span style="font-size: 15px">9</span></button><button class="tr" (click)="v.T.p10($event)" style="padding: 2px 0 2px 34px"><span style="width: 22px; color: #6E6E6E; font-size: 14px">5</span><span style="font-size: 16px">Meu setup</span><span class="dots"></span><span style="font-size: 15px">10</span></button><button class="tr" (click)="v.T.p11($event)" style="padding: 7px 0 3px"><span style="width: 34px; color: #1F4FB8; font-variant: small-caps; font-size: 15px">iii</span><span style="font-size: 17px; font-variant: small-caps; letter-spacing: .08em">parte projetos</span><span class="dots"></span><span style="font-size: 15px">11</span></button><button class="tr" (click)="v.T.p12($event)" style="padding: 2px 0 2px 34px"><span style="width: 22px; color: #6E6E6E; font-size: 14px"></span><span style="font-size: 16px">NewCareers</span><span class="dots"></span><span style="font-size: 15px">12</span></button><button class="tr" (click)="v.T.p16($event)" style="padding: 2px 0 2px 34px"><span style="width: 22px; color: #6E6E6E; font-size: 14px"></span><span style="font-size: 16px">Sistema de Sorveteria</span><span class="dots"></span><span style="font-size: 15px">16</span></button><button class="tr" (click)="v.T.p17($event)" style="padding: 2px 0 2px 34px"><span style="width: 22px; color: #6E6E6E; font-size: 14px"></span><span style="font-size: 16px">Clone do Facebook</span><span class="dots"></span><span style="font-size: 15px">17</span></button><button class="tr" (click)="v.T.p18($event)" style="padding: 2px 0 2px 34px"><span style="width: 22px; color: #6E6E6E; font-size: 14px"></span><span style="font-size: 16px">Quiz de Programação</span><span class="dots"></span><span style="font-size: 15px">18</span></button><button class="tr" (click)="v.T.p19($event)" style="padding: 7px 0 3px"><span style="width: 34px; color: #1F4FB8; font-variant: small-caps; font-size: 15px">iv</span><span style="font-size: 17px; font-variant: small-caps; letter-spacing: .08em">parte faculdade</span><span class="dots"></span><span style="font-size: 15px">19</span></button><button class="tr" (click)="v.T.p20($event)" style="padding: 2px 0 2px 34px"><span style="width: 22px; color: #6E6E6E; font-size: 14px"></span><span style="font-size: 16px">Controle de Eventos</span><span class="dots"></span><span style="font-size: 15px">20</span></button><button class="tr" (click)="v.T.p22($event)" style="padding: 2px 0 2px 34px"><span style="width: 22px; color: #6E6E6E; font-size: 14px"></span><span style="font-size: 16px">Almoxarifado</span><span class="dots"></span><span style="font-size: 15px">22</span></button><button class="tr" (click)="v.T.p23($event)" style="padding: 2px 0 2px 34px"><span style="width: 22px; color: #6E6E6E; font-size: 14px"></span><span style="font-size: 16px">Dashboards de BI</span><span class="dots"></span><span style="font-size: 15px">23</span></button><button class="tr" (click)="v.T.p24($event)" style="padding: 7px 0 3px"><span style="width: 34px; color: #1F4FB8; font-variant: small-caps; font-size: 15px"></span><span style="font-size: 17px; font-variant: small-caps; letter-spacing: .08em">índice</span><span class="dots"></span><span style="font-size: 15px">24</span></button><button class="tr" (click)="v.T.p25($event)" style="padding: 7px 0 3px"><span style="width: 34px; color: #1F4FB8; font-variant: small-caps; font-size: 15px"></span><span style="font-size: 17px; font-variant: small-caps; letter-spacing: .08em">posfácio</span><span class="dots"></span><span style="font-size: 15px">25</span></button>
+<div class="fo"><button class="ar" (click)="v.prev($event)" aria-label="Página anterior">←</button><span>2</span><span style="width: 44px"></span></div>
+</div>
+<!-- F4 p3 -->
+<div class="pg R" [style]="v.F.f4">
+<div class="rh">prefácio</div>
+<p style="margin: 0 0 22px; text-align: center; font-style: italic; font-size: 20px; line-height: 1.35; color: #333">“Sistemas fáceis de manter,<br>evoluir e escalar.”</p>
+<img src="assets/img/heitor-foto.jpg" alt="Heitor Araujo em sua mesa de trabalho" style="width: 100%; height: 230px; object-fit: cover; object-position: 50% 3%; display: block; border: 1px solid #DAD7CF">
+<div class="cap" style="margin-bottom: 18px">Fig. 1 — O autor.</div>
+<p class="bd"><span class="ds" style="float: left; font-size: 66px; line-height: .78; margin: 6px 8px 0 0; color: #1F4FB8">S</span>ou desenvolvedor full stack e crio aplicações web completas: interfaces modernas em Angular e APIs bem estruturadas em Laravel, sempre com foco em performance, organização e escalabilidade.</p>
+<p class="bd">Trabalho no sistema inteiro, do front ao back, e hoje me aprofundo em arquitetura e na integração entre as camadas. Este livro mostra o que eu sei — e, principalmente, como eu faço.</p>
+<p style="margin: 14px 0 0; text-align: right; font-style: italic; font-size: 17px">— Heitor</p>
+<div class="fo"><span style="width: 44px"></span><span>3</span><button class="ar" (click)="v.next($event)" aria-label="Próxima página">→</button></div>
+</div>
+<!-- F5 p4 -->
+<div class="pg L" [style]="v.F.f5">
+<div style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding-bottom: 30px">
+<div class="sc" style="letter-spacing: .3em">parte i</div>
+<div class="ds" style="font-size: 150px; line-height: .9; color: #0E2350; margin-top: 10px">I</div>
+<div class="ds" style="font-size: 48px; margin-top: 6px">Quem sou</div>
+<div style="width: 60px; height: 1px; background: #141414; margin: 22px 0"></div>
+<p style="margin: 0 0 26px; font-style: italic; font-size: 18px; line-height: 1.5; color: #444; max-width: 380px">Do suporte técnico ao desenvolvimento de sistemas completos.</p>
+<div style="display: flex; gap: 10px; justify-content: center; font-size: 16px; padding: 3px 0"><span>1 · Trajetória</span><span style="color: #1F4FB8">5</span></div><div style="display: flex; gap: 10px; justify-content: center; font-size: 16px; padding: 3px 0"><span>2 · Perfil do autor</span><span style="color: #1F4FB8">6</span></div>
+</div>
+<div class="fo" style="margin-top: 0"><button class="ar" (click)="v.prev($event)" aria-label="Página anterior">←</button><span>4</span><span style="width: 44px"></span></div>
+</div>
+<!-- F6 p5 -->
+<div class="pg R" [style]="v.F.f6">
+<div class="rh">trajetória</div>
+<div style="text-align: center; margin: 46px 0 32px"><div class="sc">capítulo 1</div><div class="ds" style="font-size: 46px; line-height: 1.05; margin-top: 4px">Do suporte ao full stack</div></div>
+<div style="display: grid; grid-template-columns: 92px 1fr; row-gap: 20px; column-gap: 16px; font-size: 17px; line-height: 1.45">
+<span class="sc">hoje</span><div><b style="font-weight: 600">Desenvolvedor Full Stack</b>, autônomo.<br><span style="color: #444">Projetos próprios e para clientes com Angular, TypeScript, Laravel e Ionic.</span></div>
+<span class="sc" style="color: #141414">antes</span><div><b style="font-weight: 600">Desenvolvedor Web</b>, Geminis Soluções.<br><span style="color: #444">Aplicações em Angular, Laravel e Ionic: interfaces, APIs REST e manutenção de sistemas.</span></div>
+<span class="sc" style="color: #141414">2025</span><div><b style="font-weight: 600">Analista de Suporte Júnior</b>, HD Soluções e Tecnologia.<br><span style="color: #444">Suporte a usuários e sistemas, ambientes e infraestrutura.</span></div>
+<span class="sc" style="color: #141414">2025</span><div><b style="font-weight: 600">Analista de Suporte</b>, Unifunec.<br><span style="color: #444">Redes, infraestrutura e manutenção de equipamentos.</span></div>
+<span class="sc" style="color: #141414">2023–24</span><div><b style="font-weight: 600">Freelancer</b> em desenvolvimento web e design.<br><span style="color: #444">Sites, interfaces e peças gráficas para clientes reais.</span></div>
+</div>
+<div class="fo"><span style="width: 44px"></span><span>5</span><button class="ar" (click)="v.next($event)" aria-label="Próxima página">→</button></div>
+</div>
+<!-- F7 p6 -->
+<div class="pg L" [style]="v.F.f7">
+<div class="rh">heitor araujo, full stack</div>
+<div style="text-align: center; margin: 30px 0 22px"><div class="sc">capítulo 2</div><div class="ds" style="font-size: 46px; line-height: 1.05; margin-top: 4px">Perfil do autor</div><div style="font-style: italic; font-size: 18px; color: #1F4FB8; margin-top: 6px">a ficha de quem escreveu este livro</div></div>
+<div style="display: grid; grid-template-columns: 150px 1fr; gap: 20px; align-items: start">
+<img src="assets/img/heitor-foto.jpg" alt="Retrato de Heitor Araujo" style="width: 150px; height: 190px; object-fit: cover; object-position: 50% 22%; display: block; border: 1px solid #DAD7CF">
+<p class="bd" style="font-size: 16px">Sou desenvolvedor full stack e hoje trabalho de forma autônoma, do front-end ao back-end. Gosto de sistemas bem organizados, que continuam fáceis de manter muito depois da entrega.</p>
+</div>
+<div style="margin-top: 16px; border-top: 1px solid #141414; padding-top: 10px; display: grid; grid-template-columns: 110px 1fr; row-gap: 5px; font-size: 15px"><span class="sc">nome</span><span>Heitor André Zerbato Araujo</span><span class="sc">hoje</span><span>Desenvolvedor full stack autônomo</span><span class="sc">stack</span><span>Angular, TypeScript, Laravel, Ionic, Java e Spring Boot</span><span class="sc">atuação</span><span>Frontend, back-end e mobile</span><span class="sc">trabalho</span><span>Sistemas completos, front + back</span><span class="sc">estudando</span><span>Arquitetura, performance e integração</span><span class="sc">agenda</span><span>Aberta a projetos e freelas</span><span class="sc">marca</span><span>araujo studio · &#64;heitoraraujo.dev</span></div>
+<div class="fo"><button class="ar" (click)="v.prev($event)" aria-label="Página anterior">←</button><span>6</span><span style="width: 44px"></span></div>
+</div>
+<!-- F8 p7 -->
+<div class="pg R" [style]="v.F.f8">
+<div style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding-bottom: 30px">
+<div class="sc" style="letter-spacing: .3em">parte ii</div>
+<div class="ds" style="font-size: 150px; line-height: .9; color: #0E2350; margin-top: 10px">II</div>
+<div class="ds" style="font-size: 48px; margin-top: 6px">Como trabalho</div>
+<div style="width: 60px; height: 1px; background: #141414; margin: 22px 0"></div>
+<p style="margin: 0 0 26px; font-style: italic; font-size: 18px; line-height: 1.5; color: #444; max-width: 380px">O método, as ferramentas e a bancada por trás de cada entrega.</p>
+<div style="display: flex; gap: 10px; justify-content: center; font-size: 16px; padding: 3px 0"><span>3 · Método</span><span style="color: #1F4FB8">8</span></div><div style="display: flex; gap: 10px; justify-content: center; font-size: 16px; padding: 3px 0"><span>4 · A stack</span><span style="color: #1F4FB8">9</span></div><div style="display: flex; gap: 10px; justify-content: center; font-size: 16px; padding: 3px 0"><span>5 · Meu setup</span><span style="color: #1F4FB8">10</span></div>
+</div>
+<div class="fo" style="margin-top: 0"><span style="width: 44px"></span><span>7</span><button class="ar" (click)="v.next($event)" aria-label="Próxima página">→</button></div>
+</div>
+<!-- F9 p8 -->
+<div class="pg L" [style]="v.F.f9">
+<div class="rh">heitor araujo, full stack</div>
+<div style="text-align: center; margin: 46px 0 34px"><div class="sc">capítulo 3</div><div class="ds" style="font-size: 46px; line-height: 1.05; margin-top: 4px">Método</div></div>
+<p class="bd">Todo sistema que construo passa por três camadas, pensadas juntas desde o começo — porque é assim que ele funciona como um todo.</p>
+<p class="bd"><span class="sc" style="color: #141414">A base técnica.</span> Começo pela arquitetura e pela organização do código, com Clean Code e boas práticas, para que o projeto seja fácil de manter e cresça sem virar bagunça.</p>
+<p class="bd"><span class="sc" style="color: #141414">A interface.</span> No Angular, crio telas componentizadas e responsivas, priorizando usabilidade e uma experiência clara e intuitiva.</p>
+<p class="bd"><span class="sc" style="color: #141414">O back-end.</span> No Laravel, construo APIs REST com regras de negócio, autenticação e a comunicação entre front-end e back-end bem estruturadas.</p>
+<div class="fo"><button class="ar" (click)="v.prev($event)" aria-label="Página anterior">←</button><span>8</span><span style="width: 44px"></span></div>
+</div>
+<!-- F10 p9 -->
+<div class="pg R" [style]="v.F.f10">
+<div class="rh">a stack</div>
+<div style="text-align: center; margin: 40px 0 22px"><div class="sc">capítulo 4</div><div class="ds" style="font-size: 46px; line-height: 1.05; margin-top: 4px">A stack</div></div>
+<p class="bd" style="text-align: center; font-style: italic; margin-bottom: 14px">Tabela 1 — Ferramentas e tempo de uso, em anos.</p>
+<div style="border-top: 1.5px solid #141414; border-bottom: 1.5px solid #141414; font-size: 15.5px">
+<div style="display: grid; grid-template-columns: 1fr 92px 54px; padding: 6px 0; border-bottom: 1px solid #141414" class="sc"><span style="color: #141414">ferramenta</span><span style="color: #141414">área</span><span style="color: #141414; text-align: right">anos</span></div>
+@for (k of v.stack; track $index) {<div style="display: grid; grid-template-columns: 1fr 92px 54px; padding: 6px 0"><span>{{ k.n }} <i style="color: #1F4FB8; font-size: 13px">{{ k.s }}</i></span><span style="color: #555">{{ k.a }}</span><span style="text-align: right">{{ k.y }}</span></div>}
+</div>
+<div class="fo"><span style="width: 44px"></span><span>9</span><button class="ar" (click)="v.next($event)" aria-label="Próxima página">→</button></div>
+</div>
+<!-- F11 p10 -->
+<div class="pg L" [style]="v.F.f11">
+<div class="rh">heitor araujo, full stack</div>
+<div style="text-align: center; margin: 46px 0 32px"><div class="sc">capítulo 5</div><div class="ds" style="font-size: 46px; line-height: 1.05; margin-top: 4px">Meu setup</div><div style="font-style: italic; font-size: 18px; color: #1F4FB8; margin-top: 6px">a bancada de trabalho</div></div>
+<p class="bd">Trabalho num PC com Windows. Os bancos de dados rodam em containers Docker — PostgreSQL e MySQL — e eu os acesso pelo DBeaver. Para Java e Spring Boot, uso o Apache NetBeans.</p>
+<p class="bd">Mantenho cada projeto no seu próprio ambiente, sem mexer no que já está funcionando — e uso IA como apoio para prototipar e estruturar código.</p>
+<p class="bd" style="text-align: center; font-style: italic; margin: 18px 0 8px">Tabela 2 — Ferramentas da bancada.</p>
+<div style="border-top: 1.5px solid #141414; border-bottom: 1.5px solid #141414; font-size: 15.5px">
+<div style="display: grid; grid-template-columns: 170px 1fr; padding: 5px 0; border-bottom: 1px solid #141414" class="sc"><span style="color: #141414">ferramenta</span><span style="color: #141414">para quê</span></div>
+<div style="display: grid; grid-template-columns: 170px 1fr; padding: 4px 0"><span>Docker Desktop</span><span style="color: #444">bancos e ambientes isolados</span></div>
+<div style="display: grid; grid-template-columns: 170px 1fr; padding: 4px 0"><span>PostgreSQL · MySQL</span><span style="color: #444">dados dos sistemas</span></div>
+<div style="display: grid; grid-template-columns: 170px 1fr; padding: 4px 0"><span>DBeaver</span><span style="color: #444">consultas e administração</span></div>
+<div style="display: grid; grid-template-columns: 170px 1fr; padding: 4px 0"><span>Apache NetBeans</span><span style="color: #444">Java e Spring Boot</span></div>
+<div style="display: grid; grid-template-columns: 170px 1fr; padding: 4px 0"><span>Codex · AI Studio</span><span style="color: #444">apoio no código e protótipos</span></div>
+</div>
+<div class="fo"><button class="ar" (click)="v.prev($event)" aria-label="Página anterior">←</button><span>10</span><span style="width: 44px"></span></div>
+</div>
+<!-- F12 p11 -->
+<div class="pg R" [style]="v.F.f12">
+<div style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding-bottom: 30px">
+<div class="sc" style="letter-spacing: .3em">parte iii</div>
+<div class="ds" style="font-size: 150px; line-height: .9; color: #0E2350; margin-top: 10px">III</div>
+<div class="ds" style="font-size: 48px; margin-top: 6px">Projetos</div>
+<div style="width: 60px; height: 1px; background: #141414; margin: 22px 0"></div>
+<p style="margin: 0 0 26px; font-style: italic; font-size: 18px; line-height: 1.5; color: #444; max-width: 380px">Do primeiro quiz ao produto próprio: quatro projetos, quatro momentos.</p>
+<div style="display: flex; gap: 10px; justify-content: center; font-size: 16px; padding: 3px 0"><span>NewCareers</span><span style="color: #1F4FB8">12</span></div><div style="display: flex; gap: 10px; justify-content: center; font-size: 16px; padding: 3px 0"><span>Sistema de Sorveteria</span><span style="color: #1F4FB8">16</span></div><div style="display: flex; gap: 10px; justify-content: center; font-size: 16px; padding: 3px 0"><span>Clone do Facebook</span><span style="color: #1F4FB8">17</span></div><div style="display: flex; gap: 10px; justify-content: center; font-size: 16px; padding: 3px 0"><span>Quiz de Programação</span><span style="color: #1F4FB8">18</span></div>
+</div>
+<div class="fo" style="margin-top: 0"><span style="width: 44px"></span><span>11</span><button class="ar" (click)="v.next($event)" aria-label="Próxima página">→</button></div>
+</div>
+<!-- F13 p12 -->
+<div class="pg L" [style]="v.F.f13">
+<div class="rh">heitor araujo, full stack</div>
+<div style="text-align: center; margin: 26px 0 22px"><div class="sc">projeto i · produto próprio · 2024 — hoje</div><div class="ds" style="font-size: 46px; line-height: 1.05; margin-top: 4px">NewCareers</div><div style="font-style: italic; font-size: 18px; color: #1F4FB8; margin-top: 6px">do TCC ao produto</div></div>
+<p class="bd">O NewCareers é a minha plataforma de teste vocacional. A pessoa responde ao teste e recebe um resultado personalizado com as áreas, profissões e cursos que mais combinam com o seu perfil — em poucos minutos, 100% online e gratuito.</p>
+<p class="bd">É o projeto que mais me acompanha. Começou como meu trabalho de conclusão de curso, em 2024, e eu o reconstruí do zero até virar o produto que está no ar hoje, com versão desktop e mobile.</p>
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 18px; padding: 14px 0; border-top: 1px solid #141414; border-bottom: 1px solid #141414; text-align: center">
+<div><div class="ds" style="font-size: 38px; color: #1F4FB8">v1</div><div class="sc" style="color: #141414">2024 · o tcc</div><div style="font-size: 14.5px; color: #444; margin-top: 4px">PHP, MySQL e JavaScript</div></div>
+<div><div class="ds" style="font-size: 38px; color: #1F4FB8">v2</div><div class="sc" style="color: #141414">hoje · o produto</div><div style="font-size: 14.5px; color: #444; margin-top: 4px">Angular, Laravel e Docker</div></div>
+</div><div style="margin-top: 14px; border-top: 1px solid #141414; padding-top: 10px; display: grid; grid-template-columns: 110px 1fr; row-gap: 5px; font-size: 15px"><span class="sc">tipo</span><span>Produto próprio</span><span class="sc">plataformas</span><span>Desktop e mobile</span><span class="sc">áreas</span><span>Saúde, Gestão, Tecnologia, Meio Ambiente, Artes</span><span class="sc">acesso</span><span>100% online e gratuito</span></div>
+<div class="fo"><button class="ar" (click)="v.prev($event)" aria-label="Página anterior">←</button><span>12</span><span style="width: 44px"></span></div>
+</div>
+<!-- F14 p13 -->
+<div class="pg R" [style]="v.F.f14">
+<div class="rh">newcareers</div>
+<div style="text-align: center; margin: 26px 0 24px"><div class="sc">newcareers · versão 1 · 2024</div><div class="ds" style="font-size: 46px; line-height: 1.05; margin-top: 4px">O TCC</div><div style="font-style: italic; font-size: 18px; color: #1F4FB8; margin-top: 6px">onde tudo começou</div></div>
+<p class="bd">A primeira versão nasceu como meu trabalho de conclusão de curso. A ideia já era a mesma de hoje: aplicar um teste vocacional, calcular o perfil do usuário a partir das respostas e mostrar o resultado final.</p>
+<p class="bd">Atuei nas duas pontas: o front-end em HTML, CSS e JavaScript, e o back-end em PHP, com os dados guardados em MySQL — interface, regras de cálculo e banco de dados conversando entre si.</p>
+<div class="sc" style="margin: 18px 0 8px">o que a v1 já fazia</div>
+<div style="font-size: 16px; line-height: 1.45"><p style="margin: 0 0 7px"><span style="color: #1F4FB8">i.</span> Formulário com perguntas dinâmicas e retorno do perfil ao final.</p><p style="margin: 0 0 7px"><span style="color: #1F4FB8">ii.</span> Integração entre interface, regras de cálculo e persistência de dados.</p><p style="margin: 0 0 7px"><span style="color: #1F4FB8">iii.</span> Estrutura pronta para cadastro de usuários e histórico de resultados.</p></div><div style="margin-top: 10px; border-top: 1px solid #141414; padding-top: 10px; display: grid; grid-template-columns: 90px 1fr; row-gap: 5px; font-size: 15px"><span class="sc">stack</span><span>HTML, CSS, JavaScript, PHP, MySQL</span><span class="sc">papel</span><span>Front-end e back-end</span></div>
+<div class="fo"><span style="width: 44px"></span><span>13</span><button class="ar" (click)="v.next($event)" aria-label="Próxima página">→</button></div>
+</div>
+<!-- F15 p14 -->
+<div class="pg L" [style]="v.F.f15">
+<div class="rh">heitor araujo, full stack</div>
+<div style="text-align: center; margin: 18px 0 16px"><div class="sc">newcareers · versão 2 · hoje</div><div class="ds" style="font-size: 46px; line-height: 1.05; margin-top: 4px">A reconstrução</div></div>
+<img src="assets/img/newcareers-desktop.jpg" alt="Página inicial do NewCareers na versão desktop" style="width: 100%; height: auto; display: block; border: 1px solid #DAD7CF">
+<div class="cap" style="margin-bottom: 14px">Fig. 2 — Página inicial do NewCareers, versão desktop.</div>
+<p class="bd">Na segunda versão, reconstruí o NewCareers do zero com a stack que uso profissionalmente: front-end em Angular com Tailwind CSS, uma API em Laravel, banco MySQL e todo o ambiente rodando em Docker.</p>
+<p class="bd">A interface ganhou identidade própria, em azul e violeta, e um caminho mais claro: começar o teste, entender como funciona, explorar as áreas profissionais e entrar na própria conta.</p>
+<div class="fo"><button class="ar" (click)="v.prev($event)" aria-label="Página anterior">←</button><span>14</span><span style="width: 44px"></span></div>
+</div>
+<!-- F16 p15 -->
+<div class="pg R" [style]="v.F.f16">
+<div class="rh">newcareers</div>
+<div style="display: grid; grid-template-columns: 172px 1fr; gap: 24px; margin-top: 8px">
+<div><img src="assets/img/newcareers-mobile.jpg" alt="NewCareers na versão mobile" style="width: 172px; height: auto; display: block; border: 1px solid #DAD7CF"><div class="cap">Fig. 3 — Versão mobile.</div></div>
+<div>
+<div class="sc" style="margin-bottom: 8px">da v1 para a v2</div>
+<div style="border-top: 1.5px solid #141414; border-bottom: 1.5px solid #141414; font-size: 14.5px">
+<div class="sc" style="display: grid; grid-template-columns: 74px 1fr 1fr; gap: 6px; padding: 5px 0; border-bottom: 1px solid #141414; color: #141414; font-size: 12.5px"><span></span><span>v1</span><span>v2</span></div>
+<div style="display: grid; grid-template-columns: 74px 1fr 1fr; gap: 6px; padding: 5px 0"><span class="sc" style="font-size: 12.5px">front</span><span>HTML, CSS, JS</span><span>Angular, Tailwind</span></div>
+<div style="display: grid; grid-template-columns: 74px 1fr 1fr; gap: 6px; padding: 5px 0"><span class="sc" style="font-size: 12.5px">back</span><span>PHP</span><span>API em Laravel</span></div>
+<div style="display: grid; grid-template-columns: 74px 1fr 1fr; gap: 6px; padding: 5px 0"><span class="sc" style="font-size: 12.5px">banco</span><span>MySQL</span><span>MySQL</span></div>
+<div style="display: grid; grid-template-columns: 74px 1fr 1fr; gap: 6px; padding: 5px 0"><span class="sc" style="font-size: 12.5px">ambiente</span><span>—</span><span>Docker</span></div>
+<div style="display: grid; grid-template-columns: 74px 1fr 1fr; gap: 6px; padding: 5px 0"><span class="sc" style="font-size: 12.5px">telas</span><span>web</span><span>desktop e mobile</span></div>
+</div>
+<div class="sc" style="margin: 18px 0 8px">na página inicial</div>
+<div style="font-size: 16px; line-height: 1.45"><p style="margin: 0 0 7px"><span style="color: #1F4FB8">i.</span> Resultado personalizado.</p><p style="margin: 0 0 7px"><span style="color: #1F4FB8">ii.</span> Leva poucos minutos.</p><p style="margin: 0 0 7px"><span style="color: #1F4FB8">iii.</span> 100% online e gratuito.</p><p style="margin: 0 0 7px"><span style="color: #1F4FB8">iv.</span> Cinco áreas: Saúde, Gestão, Tecnologia, Meio Ambiente e Artes.</p></div>
+</div>
+</div>
+<p class="bd" style="margin-top: 16px">De um trabalho de faculdade a um produto no ar, com versão desktop e mobile.</p>
+<div class="fo"><span style="width: 44px"></span><span>15</span><button class="ar" (click)="v.next($event)" aria-label="Próxima página">→</button></div>
+</div>
+<!-- F17 p14 -->
+<div class="pg L" [style]="v.F.f17">
+<div class="rh">heitor araujo, full stack</div>
+<div style="text-align: center; margin: 22px 0 20px"><div class="sc">projeto · para empresa · 2026</div><div class="ds" style="font-size: 44px; line-height: 1.05; margin-top: 4px">Sistema de Sorveteria</div></div>
+<div data-picture-slot class="fig" style="height: 250px">Print — Sistema de Sorveteria</div>
+<div class="cap" style="margin-bottom: 14px">Fig. 4 — Tela de gerenciamento.</div>
+<p class="bd">Sistema de gerenciamento com cadastro de produtos, pedidos e controle básico de atendimento. O front-end em Angular conversa com uma API em Laravel, e os dados ficam em MySQL.</p>
+<div style="margin-top: 16px; border-top: 1px solid #141414; padding-top: 10px; display: grid; grid-template-columns: 100px 1fr; row-gap: 5px; font-size: 15px"><span class="sc">tipo</span><span>Full stack, para empresa</span><span class="sc">stack</span><span>Angular, TypeScript, Laravel, MySQL</span></div>
+<div class="fo"><button class="ar" (click)="v.prev($event)" aria-label="Página anterior">←</button><span>16</span><span style="width: 44px"></span></div>
+</div>
+<!-- F18 p15 -->
+<div class="pg R" [style]="v.F.f18">
+<div class="rh">clone do facebook</div>
+<div style="text-align: center; margin: 22px 0 20px"><div class="sc">projeto · frontend · 2024</div><div class="ds" style="font-size: 44px; line-height: 1.05; margin-top: 4px">Clone do Facebook</div></div>
+<div data-picture-slot class="fig" style="height: 250px">Print — Clone do Facebook</div>
+<div class="cap" style="margin-bottom: 14px">Fig. 5 — Feed, navegação e contatos.</div>
+<p class="bd">Interface inspirada no Facebook, com feed de notícias, barra lateral de navegação e área de contatos — um exercício de reproduzir uma interface conhecida com cuidado nos detalhes.</p>
+<div style="margin-top: 16px; border-top: 1px solid #141414; padding-top: 10px; display: grid; grid-template-columns: 100px 1fr; row-gap: 5px; font-size: 15px"><span class="sc">tipo</span><span>Clone de interface</span><span class="sc">stack</span><span>HTML, Tailwind CSS, JavaScript</span></div>
+<div class="fo"><span style="width: 44px"></span><span>17</span><button class="ar" (click)="v.next($event)" aria-label="Próxima página">→</button></div>
+</div>
+<!-- F19 p16 -->
+<div class="pg L" [style]="v.F.f19">
+<div class="rh">heitor araujo, full stack</div>
+<div style="text-align: center; margin: 22px 0 20px"><div class="sc">projeto · pessoal · 2023</div><div class="ds" style="font-size: 44px; line-height: 1.05; margin-top: 4px">Quiz de Programação</div></div>
+<div data-picture-slot class="fig" style="height: 250px">Print — Quiz de Programação</div>
+<div class="cap" style="margin-bottom: 14px">Fig. 6 — Pergunta em andamento.</div>
+<p class="bd">Aplicação interativa de perguntas e respostas sobre lógica, programação e desenvolvimento web — um dos meus primeiros projetos pessoais.</p>
+<div style="margin-top: 16px; border-top: 1px solid #141414; padding-top: 10px; display: grid; grid-template-columns: 100px 1fr; row-gap: 5px; font-size: 15px"><span class="sc">tipo</span><span>Projeto pessoal</span><span class="sc">stack</span><span>HTML, CSS, JavaScript</span></div>
+<div class="fo"><button class="ar" (click)="v.prev($event)" aria-label="Página anterior">←</button><span>18</span><span style="width: 44px"></span></div>
+</div>
+<!-- F20 p19 -->
+<div class="pg R" [style]="v.F.f20">
+<div style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding-bottom: 30px">
+<div class="sc" style="letter-spacing: .3em">parte iv</div>
+<div class="ds" style="font-size: 150px; line-height: .9; color: #0E2350; margin-top: 10px">IV</div>
+<div class="ds" style="font-size: 48px; margin-top: 6px">Faculdade</div>
+<div style="width: 60px; height: 1px; background: #141414; margin: 22px 0"></div>
+<p style="margin: 0 0 26px; font-style: italic; font-size: 18px; line-height: 1.5; color: #444; max-width: 380px">Trabalhos acadêmicos levados a sério: sistemas completos, do banco à interface.</p>
+<div style="display: flex; gap: 10px; justify-content: center; font-size: 16px; padding: 3px 0"><span>Controle de Eventos</span><span style="color: #1F4FB8">20</span></div><div style="display: flex; gap: 10px; justify-content: center; font-size: 16px; padding: 3px 0"><span>Almoxarifado</span><span style="color: #1F4FB8">22</span></div><div style="display: flex; gap: 10px; justify-content: center; font-size: 16px; padding: 3px 0"><span>Dashboards de BI</span><span style="color: #1F4FB8">23</span></div>
+</div>
+<div class="fo" style="margin-top: 0"><span style="width: 44px"></span><span>19</span><button class="ar" (click)="v.next($event)" aria-label="Próxima página">→</button></div>
+</div>
+<!-- F21 p18 -->
+<div class="pg L" [style]="v.F.f21">
+<div class="rh">controle de eventos</div>
+<div style="text-align: center; margin: 46px 0 32px"><div class="sc">trabalho acadêmico · spring boot</div><div class="ds" style="font-size: 46px; line-height: 1.05; margin-top: 4px">Controle de Eventos</div><div style="font-style: italic; font-size: 18px; color: #1F4FB8; margin-top: 6px">sistema web de eventos e inscrições</div></div>
+<p class="bd">Sistema web para gerenciar eventos, participantes e inscrições, construído em Spring Boot. Os participantes se cadastram, navegam por um catálogo, se inscrevem e acompanham tudo em “Meus eventos”; os administradores cuidam do resto.</p>
+<p class="bd">O projeto cobre segurança, perfis de acesso, histórico de cancelamentos e relatórios — e tem testes automatizados para garantir que as regras continuam valendo.</p>
+<div style="margin-top: 16px; border-top: 1px solid #141414; padding-top: 10px; display: grid; grid-template-columns: 110px 1fr; row-gap: 5px; font-size: 15px"><span class="sc">linguagem</span><span>Java 21</span><span class="sc">framework</span><span>Spring Boot 3, Spring Security</span><span class="sc">interface</span><span>Thymeleaf</span><span class="sc">banco</span><span>PostgreSQL</span><span class="sc">ambiente</span><span>Apache NetBeans</span></div>
+<div class="fo"><button class="ar" (click)="v.prev($event)" aria-label="Página anterior">←</button><span>20</span><span style="width: 44px"></span></div>
+</div>
+<!-- F22 p19 -->
+<div class="pg R" [style]="v.F.f22">
+<div class="rh">heitor araujo, full stack</div>
+<div style="margin-top: 10px"></div><div data-picture-slot class="fig" style="height: 240px">Print — Controle de Eventos</div>
+<div class="cap" style="margin-bottom: 14px">Fig. 7 — Catálogo de eventos.</div>
+<div class="sc" style="margin: 6px 0 8px">o que o sistema faz</div>
+<div style="font-size: 16px; line-height: 1.5">
+<p style="margin: 0 0 6px"><span style="color: #1F4FB8">i.</span> Login com Spring Security e senhas criptografadas (BCrypt).</p>
+<p style="margin: 0 0 6px"><span style="color: #1F4FB8">ii.</span> Perfis de acesso: administrador e participante.</p>
+<p style="margin: 0 0 6px"><span style="color: #1F4FB8">iii.</span> Cadastro público e inscrição em eventos.</p>
+<p style="margin: 0 0 6px"><span style="color: #1F4FB8">iv.</span> Cancelamento com histórico de inscrições.</p>
+<p style="margin: 0"><span style="color: #1F4FB8">v.</span> Relatórios com download em PDF.</p>
+</div>
+<div class="fo"><span style="width: 44px"></span><span>21</span><button class="ar" (click)="v.next($event)" aria-label="Próxima página">→</button></div>
+</div>
+<!-- F23 p20 -->
+<div class="pg L" [style]="v.F.f23">
+<div class="rh">almoxarifado</div>
+<div style="text-align: center; margin: 20px 0 18px"><div class="sc">trabalho acadêmico · java</div><div class="ds" style="font-size: 46px; line-height: 1.05; margin-top: 4px">Almoxarifado</div><div style="font-style: italic; font-size: 18px; color: #1F4FB8; margin-top: 6px">sistema de gestão de estoque</div></div><div data-picture-slot class="fig" style="height: 230px">Print — Sistema de Almoxarifado</div>
+<div class="cap" style="margin-bottom: 14px">Fig. 8 — Tela de cadastro.</div>
+<p class="bd">Sistema desktop em Java com interface Swing para a gestão de um almoxarifado: cadastro e controle dos itens em estoque, com as operações completas de criar, consultar, editar e excluir.</p>
+<p class="bd">Acompanhado de um relatório técnico documentando requisitos, diagramas e testes.</p>
+<div class="fo"><button class="ar" (click)="v.prev($event)" aria-label="Página anterior">←</button><span>22</span><span style="width: 44px"></span></div>
+</div>
+<!-- F24 p21 -->
+<div class="pg R" [style]="v.F.f24">
+<div class="rh">heitor araujo, full stack</div>
+<div style="text-align: center; margin: 20px 0 18px"><div class="sc">trabalho acadêmico · business intelligence</div><div class="ds" style="font-size: 46px; line-height: 1.05; margin-top: 4px">Dashboards de BI</div><div style="font-style: italic; font-size: 18px; color: #1F4FB8; margin-top: 6px">dados que ajudam a decidir</div></div>
+<p class="bd">Em grupo de três, construí painéis dinâmicos em Excel, com gráficos e filtros, a partir de dados públicos reais.</p>
+<p class="bd"><span class="sc" style="color: #141414">Segurança viária.</span> Acidentes da PRF nas rodovias federais de São Paulo, de 2023 a 2026, para responder: <i>quais trechos e horários priorizar na fiscalização?</i></p>
+<p class="bd"><span class="sc" style="color: #141414">Combustíveis.</span> Preços da ANP em São Paulo, de julho de 2025 a junho de 2026, pensado para um gestor de frota.</p>
+<div style="margin-top: 14px"></div><div data-picture-slot class="fig" style="height: 170px">Print — Dashboard de BI</div>
+<div class="cap" style="margin-bottom: 14px">Fig. 9 — Painel de segurança viária.</div>
+<div class="fo"><span style="width: 44px"></span><span>23</span><button class="ar" (click)="v.next($event)" aria-label="Próxima página">→</button></div>
+</div>
+<!-- F25 p24 -->
+<div class="pg L" [style]="v.F.f25">
+<div class="rh">índice</div>
+<div style="text-align: center; margin: 46px 0 32px"><div class="sc">referências</div><div class="ds" style="font-size: 46px; line-height: 1.05; margin-top: 4px">Índice</div></div><div style="display: grid; grid-template-columns: 1fr 1fr; gap: 26px; font-size: 15.5px"><div><div style="display: flex; gap: 6px; padding: 3px 0"><span>Angular</span><span class="dots" style="transform: translateY(-4px)"></span><span style="color: #1F4FB8">8, 9, 12, 14, 16</span></div><div style="display: flex; gap: 6px; padding: 3px 0"><span>API REST</span><span class="dots" style="transform: translateY(-4px)"></span><span style="color: #1F4FB8">8, 14, 16</span></div><div style="display: flex; gap: 6px; padding: 3px 0"><span>BCrypt</span><span class="dots" style="transform: translateY(-4px)"></span><span style="color: #1F4FB8">21</span></div><div style="display: flex; gap: 6px; padding: 3px 0"><span>Clean Code</span><span class="dots" style="transform: translateY(-4px)"></span><span style="color: #1F4FB8">8</span></div><div style="display: flex; gap: 6px; padding: 3px 0"><span>DBeaver</span><span class="dots" style="transform: translateY(-4px)"></span><span style="color: #1F4FB8">10</span></div><div style="display: flex; gap: 6px; padding: 3px 0"><span>Docker</span><span class="dots" style="transform: translateY(-4px)"></span><span style="color: #1F4FB8">9, 10, 14</span></div><div style="display: flex; gap: 6px; padding: 3px 0"><span>Excel</span><span class="dots" style="transform: translateY(-4px)"></span><span style="color: #1F4FB8">23</span></div><div style="display: flex; gap: 6px; padding: 3px 0"><span>Ionic</span><span class="dots" style="transform: translateY(-4px)"></span><span style="color: #1F4FB8">5, 9</span></div><div style="display: flex; gap: 6px; padding: 3px 0"><span>Java</span><span class="dots" style="transform: translateY(-4px)"></span><span style="color: #1F4FB8">9, 20, 22</span></div><div style="display: flex; gap: 6px; padding: 3px 0"><span>JavaScript</span><span class="dots" style="transform: translateY(-4px)"></span><span style="color: #1F4FB8">9, 13, 17, 18</span></div><div style="display: flex; gap: 6px; padding: 3px 0"><span>Laravel</span><span class="dots" style="transform: translateY(-4px)"></span><span style="color: #1F4FB8">8, 9, 14, 16</span></div></div><div><div style="display: flex; gap: 6px; padding: 3px 0"><span>MySQL</span><span class="dots" style="transform: translateY(-4px)"></span><span style="color: #1F4FB8">10, 13, 14, 16</span></div><div style="display: flex; gap: 6px; padding: 3px 0"><span>NetBeans</span><span class="dots" style="transform: translateY(-4px)"></span><span style="color: #1F4FB8">10, 20</span></div><div style="display: flex; gap: 6px; padding: 3px 0"><span>PHP</span><span class="dots" style="transform: translateY(-4px)"></span><span style="color: #1F4FB8">9, 13</span></div><div style="display: flex; gap: 6px; padding: 3px 0"><span>PostgreSQL</span><span class="dots" style="transform: translateY(-4px)"></span><span style="color: #1F4FB8">10, 20</span></div><div style="display: flex; gap: 6px; padding: 3px 0"><span>SCSS</span><span class="dots" style="transform: translateY(-4px)"></span><span style="color: #1F4FB8">9</span></div><div style="display: flex; gap: 6px; padding: 3px 0"><span>Spring Boot</span><span class="dots" style="transform: translateY(-4px)"></span><span style="color: #1F4FB8">9, 20, 21</span></div><div style="display: flex; gap: 6px; padding: 3px 0"><span>Swing</span><span class="dots" style="transform: translateY(-4px)"></span><span style="color: #1F4FB8">22</span></div><div style="display: flex; gap: 6px; padding: 3px 0"><span>Tailwind CSS</span><span class="dots" style="transform: translateY(-4px)"></span><span style="color: #1F4FB8">9, 14, 17</span></div><div style="display: flex; gap: 6px; padding: 3px 0"><span>Thymeleaf</span><span class="dots" style="transform: translateY(-4px)"></span><span style="color: #1F4FB8">20</span></div><div style="display: flex; gap: 6px; padding: 3px 0"><span>TypeScript</span><span class="dots" style="transform: translateY(-4px)"></span><span style="color: #1F4FB8">9, 16</span></div></div></div>
+<div class="fo"><button class="ar" (click)="v.prev($event)" aria-label="Página anterior">←</button><span>24</span><span style="width: 44px"></span></div>
+</div>
+<!-- F26 p23 -->
+<div class="pg R" [style]="v.F.f26">
+<div class="rh">posfácio</div>
+<div style="text-align: center; margin: 46px 0 34px"><div class="sc">posfácio</div><div class="ds" style="font-size: 52px; line-height: 1.02; margin-top: 4px">Vamos conversar?</div></div>
+<p class="bd">Projetos, freelas ou uma vaga. Se é para construir algo completo, do layout à API, o próximo capítulo pode ser o seu projeto.</p>
+<div style="margin-top: 26px; display: flex; flex-direction: column">
+<a href="mailto:contato.heitoraraujo&#64;gmail.com" class="tr"><span style="font-size: 19px">E-mail</span><span class="dots"></span><i style="font-size: 15px; color: #1F4FB8">escrever</i></a>
+<a href="https://linkedin.com/in/heitor-araujo-9693a92a0" target="_blank" rel="noopener" class="tr"><span style="font-size: 19px">LinkedIn</span><span class="dots"></span><i style="font-size: 15px; color: #1F4FB8">abrir</i></a>
+<a href="https://github.com/Zelbato" target="_blank" rel="noopener" class="tr"><span style="font-size: 19px">GitHub</span><span class="dots"></span><i style="font-size: 15px; color: #1F4FB8">abrir</i></a>
+<a href="https://www.instagram.com/heitoraraujo.dev/" target="_blank" rel="noopener" class="tr"><span style="font-size: 19px">Instagram</span><span class="dots"></span><i style="font-size: 15px; color: #1F4FB8">&#64;heitoraraujo.dev</i></a>
+</div>
+<div class="fo"><span style="width: 44px"></span><span>25</span><button class="ar" (click)="v.next($event)" aria-label="Próxima página">→</button></div>
+</div>
+<!-- F27 p24 -->
+<div class="pg L" [style]="(v.F.f27) + '; align-items: center; text-align: center'">
+<div class="rh" style="width: 100%">heitor araujo, full stack</div>
+<div style="margin-top: 220px; font-size: 14.5px; line-height: 1.8; color: #4A4A4A">
+<div class="sc" style="color: #141414; margin-bottom: 10px">colofão</div>
+<i>Heitor Araujo, Full Stack</i> — Volume I.<br>Escrito, desenhado e programado por Heitor Araujo, em 2026.<br>Composto em EB Garamond e Instrument Serif.<br>Impresso em tela, encadernado em código.
+</div>
+<button (click)="v.restart($event)" style="margin-top: 40px; min-height: 44px; padding: 0 20px; border: 1px solid #141414; background: none; font: italic 16px 'EB Garamond', serif; cursor: pointer; color: #141414">← voltar ao início</button>
+<div class="fo" style="width: 100%"><button class="ar" (click)="v.prev($event)" aria-label="Página anterior">←</button><span>26</span><span style="width: 44px"></span></div>
+</div>
+<!-- F28 p25 -->
+<div class="pg R" [style]="(v.F.f28) + '; align-items: center; text-align: center'">
+<div class="rh" style="width: 100%">fim</div>
+<div class="ds" style="margin-top: 190px; font-size: 92px; font-style: italic">Fim</div>
+<div class="sc" style="letter-spacing: .3em; margin-top: 4px">do volume i</div>
+<div style="color: #1F4FB8; font-size: 24px; margin-top: 18px">⁂</div>
+<p style="margin: 26px 0 0; font-style: italic; font-size: 19px; line-height: 1.5; color: #444">O próximo capítulo<br>pode ser o seu projeto.</p>
+<button (click)="v.T.p25($event)" style="margin-top: 30px; min-height: 44px; padding: 0 20px; border: 1px solid #141414; background: none; font: italic 16px 'EB Garamond', serif; cursor: pointer; color: #141414">vamos conversar →</button>
+<div class="fo" style="width: 100%"><span style="width: 44px"></span><span>27</span><button class="ar" (click)="v.next($event)" aria-label="Próxima página">→</button></div>
+</div>
+<!-- F29 p26 -->
+<div class="pg L" [style]="v.F.f29">
+<div style="flex: 1; display: flex; align-items: center; justify-content: center; font-style: italic; font-size: 14px; color: #8A8A8A">Esta página foi deixada em branco intencionalmente.</div>
+<div class="fo"><button class="ar" (click)="v.prev($event)" aria-label="Página anterior">←</button><span>28</span><span style="width: 44px"></span></div>
+</div>
+<!-- F30 -->
+<div [style]="(v.F.f30) + ';position:absolute;left:0;top:0;width:460px;height:862px;box-sizing:border-box;overflow:hidden;border-radius:0 6px 6px 0;background-color:#0E2350;background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.035) 0 1px,transparent 1px 3px),repeating-linear-gradient(-45deg,rgba(0,0,0,.08) 0 1px,transparent 1px 3px)'">
+<div style="position: absolute; left: 0; top: 10px; bottom: 10px; right: 10px; background-color:#F3F5FA;background-image:repeating-linear-gradient(45deg,rgba(31,79,184,.16) 0 1px,transparent 1px 16px),repeating-linear-gradient(-45deg,rgba(31,79,184,.16) 0 1px,transparent 1px 16px); box-shadow: inset 18px 0 22px -16px rgba(0,0,0,.3)"></div>
+<button (click)="v.prev($event)" aria-label="Página anterior" style="position: absolute; left: 20px; bottom: 24px; width: 48px; height: 48px; border: 0; background: none; color: #1F4FB8; font: 22px 'EB Garamond', serif; cursor: pointer">←</button>
+</div>
+<!-- F31 -->
+<div [style]="(v.F.f31) + ';position:absolute;left:0;top:0;width:460px;height:862px;box-sizing:border-box;overflow:hidden;border-radius:0 6px 6px 0;background-color:#0E2350;background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.035) 0 1px,transparent 1px 3px),repeating-linear-gradient(-45deg,rgba(0,0,0,.08) 0 1px,transparent 1px 3px)'">
+<div style="position: absolute; left: 18px; top: 0; bottom: 0; width: 3px; background: rgba(0,0,0,.35)"></div>
+<div style="position: absolute; left: 40px; right: 20px; top: 20px; bottom: 20px; border: 1px solid rgba(233,237,246,.5)"></div>
+<div style="position: relative; height: 100%; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 100px 46px 64px 64px; box-sizing: border-box; font-family: 'EB Garamond', serif; color:#E9EDF6;text-shadow:0 1px 0 rgba(0,0,0,.55),0 -1px 0 rgba(255,255,255,.18)">
+<span class="ds" style="font-size: 38px; line-height: 1.05; margin-bottom: 18px">Heitor Araujo, <i>Full Stack</i></span>
+<p style="margin: 0; font-style: italic; font-size: 22px; line-height: 1.4">“Um desenvolvedor que constrói do layout à API — e que conta cada projeto como um capítulo.”</p>
+<span style="margin-top: 24px; font-size: 24px">⁂</span>
+<div style="margin-top: auto; display: flex; flex-direction: column; align-items: center; gap: 18px">
+<button (click)="v.restart($event)" style="min-height: 48px; padding: 0 22px; border: 1px solid rgba(233,237,246,.6); background: rgba(0,0,0,.12); color: #E9EDF6; font: italic 17px 'EB Garamond', serif; cursor: pointer; text-shadow: none">ler de novo</button>
+<div style="background: #FBFAF6; padding: 10px 12px 6px; display: flex; flex-direction: column; align-items: center; gap: 3px; text-shadow: none"><svg width="140" height="44" viewBox="0 0 140 44" aria-hidden="true"><g fill="#141414"><rect x="0" width="3" height="44"></rect><rect x="5" width="1" height="44"></rect><rect x="9" width="4" height="44"></rect><rect x="15" width="1" height="44"></rect><rect x="19" width="2" height="44"></rect><rect x="24" width="5" height="44"></rect><rect x="31" width="1" height="44"></rect><rect x="35" width="3" height="44"></rect><rect x="41" width="2" height="44"></rect><rect x="46" width="1" height="44"></rect><rect x="50" width="4" height="44"></rect><rect x="57" width="2" height="44"></rect><rect x="62" width="1" height="44"></rect><rect x="66" width="3" height="44"></rect><rect x="72" width="5" height="44"></rect><rect x="80" width="1" height="44"></rect><rect x="84" width="2" height="44"></rect><rect x="89" width="3" height="44"></rect><rect x="95" width="1" height="44"></rect><rect x="99" width="4" height="44"></rect><rect x="106" width="2" height="44"></rect><rect x="111" width="1" height="44"></rect><rect x="115" width="5" height="44"></rect><rect x="123" width="2" height="44"></rect><rect x="128" width="1" height="44"></rect><rect x="132" width="3" height="44"></rect><rect x="137" width="3" height="44"></rect></g></svg><span style="color: #141414; font: 9px Inter, sans-serif; letter-spacing: .1em">978 2026 000121</span></div>
+</div>
+</div>
+</div>
+
+<div aria-hidden="true" [style]="v.FL"></div>
+<div [style]="v.sh.under"><div [style]="v.sh.ustrip"></div></div>
+<div [style]="v.sh.flap"><div [style]="v.sh.fstrip"></div></div>
+</div>
+</div>
+
+<div style="position: absolute; left: 0; right: 0; bottom: 18px; display: flex; justify-content: space-between; align-items: center; padding: 0 18px; z-index: 50">
+<button (click)="v.prev($event)" aria-label="Página anterior" style="width: 48px; height: 48px; border-radius: 50%; border: 1px solid #3A4252; background: none; color: #FBFAF6; font-size: 18px; cursor: pointer">←</button>
+<span style="display: flex; flex-direction: column; align-items: center; gap: 3px"><span style="font: italic 17px 'EB Garamond', serif; color: #E6EBF6">{{ v.pageLabel }}</span><span style="font-size: 11px; color: #7D8597">arraste a página com o dedo</span></span>
+<button (click)="v.next($event)" aria-label="Próxima página" style="width: 48px; height: 48px; border-radius: 50%; border: 0; background: #1F4FB8; color: #FBFAF6; font-size: 18px; cursor: pointer">→</button>
+</div>
+
+@if (v.menu) {
+<div style="position: absolute; inset: 0; z-index: 60; background: rgba(8,10,14,.72)">
+<nav aria-label="Capítulos" style="position: absolute; left: 12px; right: 12px; top: 58px; background: #FBFAF6; color: #141414; border-radius: 12px; padding: 18px 20px 10px; font-family: 'EB Garamond', serif; box-shadow: 0 20px 50px rgba(0,0,0,.5)">
+<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px"><span class="sc">capítulos</span><button (click)="v.toggleMenu($event)" aria-label="Fechar" style="width: 44px; height: 44px; border: 0; background: none; font-size: 20px; cursor: pointer; color: #141414">✕</button></div>
+@for (t of v.tabs; track $index) {<button (click)="t.go($event)" [style]="t.css"><span>{{ t.label }}</span><span style="color: #1F4FB8; font-size: 15px">{{ t.pg }}</span></button>}
+</nav>
+</div>
+}
+
+</div>

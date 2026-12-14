@@ -1,0 +1,19 @@
+body{margin:0;background:#0C0E13}
+a{color:inherit;text-decoration:none}
+.pg{position:absolute;top:0;width:620px;height:820px;box-sizing:border-box;background:#FBFAF6;color:#141414;font-family:'EB Garamond',Georgia,serif;display:flex;flex-direction:column;overflow:hidden}
+.L{left:0;padding:54px 74px 0 58px;border-radius:5px 0 0 5px;box-shadow:inset -30px 0 34px -24px rgba(0,0,0,.28)}
+.R{left:620px;padding:54px 58px 0 74px;border-radius:0 5px 5px 0;box-shadow:inset 30px 0 34px -24px rgba(0,0,0,.28)}
+.rh{text-align:center;font-variant:small-caps;letter-spacing:.14em;font-size:13px;color:#6E6E6E;margin-bottom:30px}
+.bo{position:absolute;top:-14px;width:634px;height:848px;box-sizing:border-box;overflow:hidden;color:#E9EDF6}
+.bdR{left:620px;border-radius:2px 7px 7px 2px}
+.bdL{left:-14px;border-radius:7px 2px 2px 7px}
+.fo{margin-top:auto;display:flex;justify-content:space-between;align-items:center;padding:10px 0 18px;font-size:14px;color:#5A5A5A}
+.ar{width:44px;height:44px;border:0;background:none;cursor:pointer;color:#1F4FB8;font:20px 'EB Garamond',serif}
+.sc{font-variant:small-caps;letter-spacing:.12em;font-size:14px;color:#1F4FB8}
+.bd{margin:0;font-size:17px;line-height:1.62;text-align:justify;hyphens:auto}
+.bd+.bd{text-indent:1.5em}
+.ds{font-family:'Instrument Serif',serif;font-weight:400}
+.fig{background:#ECEAE4;border:1px solid #DAD7CF;display:flex;align-items:center;justify-content:center;color:#77736B;font:13px Inter,sans-serif}
+.cap{font-style:italic;font-size:13.5px;color:#4A4A4A;margin-top:8px}
+.tr{display:flex;align-items:baseline;gap:8px;width:100%;padding:7px 0;border:0;background:none;cursor:pointer;color:#141414;font-family:'EB Garamond',serif;text-align:left}
+.dots{flex:1;border-bottom:1px dotted #9A9A9A;transform:translateY(-4px)}
