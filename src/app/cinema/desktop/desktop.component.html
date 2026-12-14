@@ -89,6 +89,7 @@
 <div style="display: flex; gap: 6px; margin-top: 22px">
 <button (click)="v.v1($event)" [style]="v.vbtn1">v1 · 2024 · TCC</button>
 <button (click)="v.v2($event)" [style]="v.vbtn2">v2 · hoje</button>
+<a href="https://github.com/Zelbato/Teste-Vocacional" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 16px; border-radius: 999px; border: 1px solid #2A3757; color: #7F9BE0; font: 600 13px Inter, sans-serif">Código ↗</a>
 </div>
 <div style="margin-top: 16px; padding: 16px 18px; border: 1px solid #1D2A47; border-radius: 16px; background: #0A0F1C">
 <div style="font: 600 15px Inter, sans-serif">{{ v.ver.t }}</div>
@@ -118,6 +119,7 @@
 <div class="ds" style="font-size: 40px; line-height: 1; margin-top: auto">{{ p.t }}</div>
 <div style="font-size: 13.5px; line-height: 1.55; color: #A9B4CC; margin-top: 10px">{{ p.d }}</div>
 <div style="font: 500 12px Inter, sans-serif; color: #C9D4EC; margin-top: 14px; padding-top: 12px; border-top: 1px solid #23304D">{{ p.s }}</div>
+@if (p.u) {<div style="display: flex; gap: 12px; margin-top: 10px">@if (p.site) {<a [href]="p.site" target="_blank" rel="noopener" style="font: 600 12px Inter, sans-serif; color: #F3F5FA">Ver site ↗</a>}<a [href]="p.u" target="_blank" rel="noopener" style="font: 600 12px Inter, sans-serif; color: #7F9BE0">Ver código ↗</a></div>}
 </div>
 }
 </div>

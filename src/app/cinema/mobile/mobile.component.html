@@ -72,6 +72,7 @@
 <div style="font: 600 14px Inter, sans-serif">{{ v.ver.t }}</div>
 <div style="font-size: 13px; line-height: 1.55; color: #A9B4CC; margin-top: 4px">{{ v.ver.d }}</div>
 <div style="display: flex; gap: 5px; flex-wrap: wrap; margin-top: 8px">@for (g of v.ver.s; track $index) {<span class="chip" style="font-size: 11px; padding: 5px 9px">{{ g }}</span>}</div>
+<a href="https://github.com/Zelbato/Teste-Vocacional" target="_blank" rel="noopener" style="display: inline-block; margin-top: 10px; font: 600 12px Inter, sans-serif; color: #7F9BE0">Ver código no GitHub ↗</a>
 </div>
 </section>
 
@@ -86,6 +87,7 @@
 <div class="ds" style="font-size: 30px; line-height: 1; margin-top: auto">{{ p.t }}</div>
 <div style="font-size: 12.5px; line-height: 1.5; color: #A9B4CC; margin-top: 8px">{{ p.d }}</div>
 <div style="font: 500 11px Inter, sans-serif; color: #C9D4EC; margin-top: 10px; padding-top: 10px; border-top: 1px solid #23304D">{{ p.s }}</div>
+@if (p.u) {<div style="display: flex; gap: 12px; margin-top: 10px">@if (p.site) {<a [href]="p.site" target="_blank" rel="noopener" style="font: 600 11px Inter, sans-serif; color: #F3F5FA">Ver site ↗</a>}<a [href]="p.u" target="_blank" rel="noopener" style="font: 600 11px Inter, sans-serif; color: #7F9BE0">Ver código ↗</a></div>}
 </div>
 }
 </div>
