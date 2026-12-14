@@ -1,4 +1,4 @@
-import { AfterViewInit, ChangeDetectionStrategy, ChangeDetectorRef, Component, HostListener, OnDestroy } from '@angular/core';
+import { AfterViewInit, ChangeDetectionStrategy, ChangeDetectorRef, Component, ElementRef, HostListener, OnDestroy } from '@angular/core';
 import { Logic } from './desktop.logic';
 
 @Component({
@@ -12,7 +12,7 @@ export class CinemaDesktopComponent implements AfterViewInit, OnDestroy {
   private logic: any = new Logic({});
   v: any = this.logic.renderVals();
 
-  constructor(private cdr: ChangeDetectorRef) {
+  constructor(private cdr: ChangeDetectorRef, private el: ElementRef<HTMLElement>) {
     this.logic.onChange = () => {
       this.v = this.logic.renderVals();
       this.cdr.markForCheck();
@@ -26,6 +26,12 @@ export class CinemaDesktopComponent implements AfterViewInit, OnDestroy {
   ngOnDestroy(): void {
     this.logic.onChange = null;
     this.logic.componentWillUnmount();
+  }
+
+  /** Rolagem nas margens laterais da tela também troca de cena. */
+  @HostListener('window:wheel', ['$event'])
+  onWindowWheel(e: WheelEvent): void {
+    if (!this.el.nativeElement.contains(e.target as Node)) this.v.wheel(e);
   }
 
   /** Setas, Page Up/Down e espaço também trocam de cena. */

@@ -99,7 +99,7 @@ export class Logic extends DCLogic {
       glow: 'position:absolute;left:' + (900 - s * 90).toFixed(0) + 'px;top:-300px;width:1100px;height:1100px;border-radius:50%;background:radial-gradient(circle,rgba(31,79,184,.32),rgba(31,79,184,0) 62%);pointer-events:none',
       sceneLabel: labels[Math.round(Math.min(N - 1, s))] + ' · ' + (Math.round(Math.min(N - 1, s)) + 1) + '/' + N,
       ringOff: (942.5 * (1 - L / 100)).toFixed(1), pct: L,
-      loadCss: 'position:absolute;inset:0;z-index:50;background:#05070C;transition:transform .9s cubic-bezier(.7,0,.2,1);transform:translateY(' + (st.loaded ? '-100%' : '0') + ')',
+      loadCss: 'position:absolute;inset:0;z-index:50;background:#05070C;' + (st.loaded ? '' : 'box-shadow:0 0 0 4000px #05070C;') + 'transition:transform .9s cubic-bezier(.7,0,.2,1);transform:translateY(' + (st.loaded ? '-100%' : '0') + ')',
       wheel: function (e) { if (!self.state.loaded) return; self.to(self.ts + (e.deltaY || e.deltaX) / 650, true); },
       pdown: function (e) { if (e.target.closest && e.target.closest('button,a')) return; self.drag = { y: e.clientY, x: e.clientX, t: self.ts }; try { e.currentTarget.setPointerCapture(e.pointerId); } catch (er) { } },
       pmove: function (e) { var d = self.drag; if (!d) return; var r = e.currentTarget.getBoundingClientRect(), k = r.width / 1440 || 1; self.to(d.t + ((d.y - e.clientY) + (d.x - e.clientX)) / k / 520, false); },
